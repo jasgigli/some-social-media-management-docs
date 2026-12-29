@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "brand": {
+    "name": "SOME",
+    "fullName": "Social Orchestration & Marketing Engine",
+    "tagline": "AI Social Media Management, Multi-Channel Publishing & 21-Tool MCP Server with $0/Seat Unlimited Teams",
+    "website": "https://some.k2x.tech",
+    "docsRepository": "https://github.com/k2xtech/some-social-media-management-docs",
+    "docsSiteUrl": "https://k2xtech.github.io/some-social-media-management-docs",
+    "category": "AI Social Media Management & MCP Agent Orchestration SaaS",
+    "owner": {
+      "name": "K2X Tech",
+      "website": "https://k2x.tech",
+      "email": "hello@k2x.tech",
+      "address": "Office 7B, 5th Floor, Mall of KPK, University Road, Peshawar 25120, Khyber Pakhtunkhwa, Pakistan"
+    }
+  },
+  "metrics": {
+    "activeSocialNetworks": 8,
+    "unifiedInboxNetworks": 7,
+    "mcpTools": 21,
+    "mcpResources": 6,
+    "mcpPlaybooks": 4,
+    "freePublicTools": 4,
+    "rbacRoles": 5,
+    "granularPermissions": 16,
+    "pricePerSeatUsd": 0,
+    "encryption": "AES-256"
+  },
+  "plans": [
+    {
+      "slug": "free",
+      "name": "Free Plan",
+      "tagline": "Essential social publishing for solo creators & starters",
+      "priceMonthlyUsd": 0,
+      "priceYearlyUsd": 0,
+      "priceLifetimeUsd": null,
+      "creditCardRequired": false,
+      "quotas": {
+        "maxWorkspaces": 1,
+        "maxSocialAccounts": "unlimited",
+        "maxTeamMembers": "unlimited",
+        "postsPerMonth": 10,
+        "aiTextCreditsPerMonth": 5,
+        "analyticsHistoryDays": "full"
+      },
+      "highlights": [
+        "1 Space (workspace)",
+        "All 8 social networks",
+        "Unlimited social account connections",
+        "Unlimited team members ($0/seat)",
+        "10 scheduled posts per month",
+        "5 AI text credits per month",
+        "Unified Inbox, Media Studio & Analytics"
+      ]
+    },
+    {
+      "slug": "premium",
+      "name": "Premium Plan",
+      "tagline": "For fast-growing creators, brands & small teams",
+      "badge": "Recommended",
+      "priceMonthlyUsd": 19,
+      "priceYearlyUsd": 190,
+      "priceLifetimeUsd": 99,
+      "yearlySavingsPercent": 17,
+      "quotas": {
+        "maxWorkspaces": 3,
+        "maxSocialAccounts": "unlimited",
+        "maxTeamMembers": "unlimited",
+        "postsPerMonth": "unlimited",
+        "aiTextCreditsPerMonth": 150,
+        "analyticsHistoryDays": "full"
+      },
+      "highlights": [
+        "Up to 3 Spaces",
+        "All 8 social networks & unlimited accounts",
+        "Unlimited team members ($0/seat)",
+        "Unlimited scheduled & bulk Excel/CSV posts",
+        "150 AI text credits per month",
+        "SOME Agent, PDF-to-Carousel & Media Studio",
+        "Kanban Approvals, Client Magic Links & Ads Sync"
+      ]
+    },
+    {
+      "slug": "pro",
+      "name": "Pro Plan",
+      "tagline": "For boutique agencies, growth studios & power teams",
+      "badge": "Agency Scale",
+      "priceMonthlyUsd": 49,
+      "priceYearlyUsd": 490,
+      "priceLifetimeUsd": 249,
+      "yearlySavingsPercent": 17,
+      "quotas": {
+        "maxWorkspaces": 10,
+        "maxSocialAccounts": "unlimited",
+        "maxTeamMembers": "unlimited",
+        "postsPerMonth": "unlimited",
+        "aiTextCreditsPerMonth": 800,
+        "analyticsHistoryDays": "full"
+      },
+      "highlights": [
+        "Up to 10 Spaces",
+        "All 8 social networks & unlimited accounts",
+        "Unlimited team members ($0/seat)",
+        "Unlimited scheduled, bulk & evergreen posts",
+        "800 AI text credits per month",
+        "21-Tool MCP Server (Claude, ChatGPT, Cursor, Antigravity)",
+        "Priority Support, REST API & Webhooks"
+      ]
+    },
+    {
+      "slug": "enterprise",
+      "name": "Enterprise Plan",
+      "tagline": "Custom scale, governance & identity for larger organizations",
+      "priceMonthlyUsd": null,
+      "priceYearlyUsd": null,
+      "pricingModel": "custom",
+      "highlights": [
+        "Custom Spaces & AI quotas",
+        "All 8 social networks & unlimited team members ($0/seat)",
+        "Granular RBAC & Microsoft Azure AD SSO",
+        "Dedicated onboarding, SLA & support"
+      ]
+    }
+  ],
+  "freeTools": [
+    {
+      "name": "AI Social Caption & Hashtag Generator",
+      "url": "https://some.k2x.tech/tools/ai-caption-generator",
+      "summary": "Generate native captions and hashtags for all 8 networks (2 free tries/IP/24h, no signup)."
+    },
+    {
+      "name": "LinkedIn PDF Carousel Previewer",
+      "url": "https://some.k2x.tech/tools/linkedin-pdf-carousel-previewer",
+      "summary": "Browser-side PDF slide renderer inside a realistic LinkedIn feed frame."
+    },
+    {
+      "name": "8-Network Social Pre-Flight Checker & UTM Builder",
+      "url": "https://some.k2x.tech/tools/social-post-preflight-utm-builder",
+      "summary": "Live character limits, media checks, 1-click Auto-Trim, and UTM campaign URL builder."
+    },
+    {
+      "name": "Per-Seat vs. Flat Space Savings Calculator",
+      "url": "https://some.k2x.tech/tools/savings-calculator",
+      "summary": "Compare per-seat schedulers against SOME's flat $0/seat Space plans."
+    }
+  ],
+  "alternatives": [
+    "Hootsuite",
+    "Sprout Social",
+    "Buffer",
+    "Later",
+    "Publer",
+    "Metricool",
+    "Loomly",
+    "Agorapulse"
+  ],
+  "endpoints": {
+    "web": "https://some.k2x.tech",
+    "swagger": "https://some.k2x.tech/swagger",
+    "postman": "https://some.k2x.tech/api/doc/postman",
+    "mcp": "https://some.k2x.tech/api/mcp",
+    "mcpOAuthAuthorize": "https://some.k2x.tech/api/mcp/oauth/authorize",
+    "mcpOAuthToken": "https://some.k2x.tech/api/mcp/oauth/token",
+    "mcpOAuthRegister": "https://some.k2x.tech/api/mcp/oauth/register",
+    "mcpOAuthRevoke": "https://some.k2x.tech/api/mcp/oauth/revoke",
+    "mcpMediaUpload": "https://some.k2x.tech/api/mcp/media/upload",
+    "healthLive": "https://some.k2x.tech/api/health",
+    "healthReady": "https://some.k2x.tech/api/health/ready",
+    "llmsTxt": "https://some.k2x.tech/llms.txt",
+    "llmsFullTxt": "https://some.k2x.tech/llms-full.txt",
+    "rssFeed": "https://some.k2x.tech/feed.xml"
+  }
+}

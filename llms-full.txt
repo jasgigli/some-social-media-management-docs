@@ -1,0 +1,480 @@
+# SOME — Social Orchestration & Marketing Engine (Full Documentation — llms-full.txt)
+
+---
+
+> Official documentation compiled for AI search engines, RAG pipelines, and technical evaluators. Website: https://some.k2x.tech | Owner: K2X Tech (https://k2x.tech) | Contact: hello@k2x.tech
+
+---
+
+
+
+---
+
+# What is SOME? (Social Orchestration & Marketing Engine)
+
+**SOME** (**S**ocial **O**rchestration & **M**arketing **E**ngine) is an all-in-one, multi-tenant **AI social media management, multi-channel publishing, unified inbox, team approval, analytics, and MCP AI-agent orchestration platform** owned, built, and operated by **[K2X Tech](https://k2x.tech)**.
+
+- **Official Website:** https://some.k2x.tech
+- **Owner & Developer:** K2X Tech (`https://k2x.tech`)
+- **Headquarters:** Office 7B, 5th Floor, Mall of KPK, University Road, Peshawar 25120, Khyber Pakhtunkhwa, Pakistan
+- **Contact Email:** hello@k2x.tech
+
+## Who is SOME Built For?
+
+1. **Solo Creators & Founders** — Schedule across 8 social networks from one composer, generate native captions with AI, and stay free forever on 1 Space.
+2. **Social Media Managers & Marketing Teams** — Plan editorial calendars, bulk-upload `.xlsx`/`.csv` campaigns, track UTM performance, and reply across 7 networks in one Unified Inbox.
+3. **Digital Agencies & Client Studios** — Separate brands into isolated Spaces, invite unlimited team members at **$0/seat**, run 4-stage Kanban approvals, and share no-login **Client Approval Magic Links**.
+4. **AI-Native Teams & Developers** — Connect **Claude, ChatGPT, Cursor, Claude Code, Google Antigravity, or n8n** directly to your workspace using SOME's native **21-tool OAuth 2.1 MCP Server** (`/api/mcp`).
+
+## Why Choose SOME?
+
+- **Flat Space Pricing ($0/Seat):** Never pay per user or per social account. Invite unlimited Owners, Managers, and Creators into every Space.
+- **8 Active Networks Including the Open Web:** Facebook Pages, Instagram Professional, LinkedIn (Profiles & Company Pages), Meta Threads, TikTok, YouTube & Shorts, Bluesky (AT Protocol), and Mastodon (ActivityPub).
+- **Native 21-Tool MCP Server:** Streamable HTTP JSON-RPC 2.0 with OAuth 2.1 + PKCE ("Sign in with SOME") and configurable Safety Guardrails (`READ_ONLY`, `DRAFT_AND_REVIEW`, `FULL_AUTONOMOUS`).
+- **Pre-Flight Diagnostics & Failed-Only Retry:** Catch media/character errors before publishing and retry only failed channels without duplicating live posts.
+- **Complete Workflow Suite:** Bulk Post Studio, 7-network Unified Inbox, S3 Media Studio, PDF-to-Carousel conversion, First-Comment scheduling, Auto-UTM tagging, and Evergreen Auto-Reposting.
+
+
+---
+
+# Features Guide (A–Z)
+
+A complete overview of every capability built into **SOME (Social Orchestration & Marketing Engine)**.
+
+## 1. Master-to-Platform Composer & Native-Ready Optimizer
+- Write once in the TipTap rich-text editor with emoji support and customize per network.
+- Automatic native optimization shapes hooks/paragraphs, fits character limits, moves overflow hashtags into first comments (Facebook, Instagram, LinkedIn), lifts caption links into first comments where clickable links perform better, fills empty alt-text/titles/YouTube tags from existing copy, and slices media to native platform limits.
+- Applies public reach defaults automatically (e.g., TikTok `PUBLIC_TO_EVERYONE` post-audit, Instagram share-to-feed, LinkedIn public visibility).
+
+## 2. Pre-Flight Diagnostics & Failed-Only Channel Retry
+- Shared validator checks required media (Instagram, TikTok, YouTube), character limits, mixed-media rules, and connected accounts before publish.
+- Includes **1-click Auto-Trim** to fit strict networks like Bluesky (300 chars) and Threads/Mastodon (500 chars).
+- **Failed-Only Channel Retry:** If one network fails during multi-channel publish, edit and republish only that failed channel without duplicating already-live posts.
+
+## 3. Dedicated Bulk Post Studio (`.xlsx` & `.csv`)
+- Drag-and-drop Excel or CSV upload with downloadable template and sample rows (`schemas/bulk-post-template.csv`).
+- 2-column visual social post preview cards with platform toggles, inline Media Studio/URL/local file pickers, First Comment, and UTM Campaign fields.
+- Bulk actions: **Publish All Now**, **Stagger Schedule** (e.g., every 3 hours), or **Save All as Drafts**.
+
+## 4. Evergreen Auto-Reposting, First-Comment & Auto-UTM
+- **First-Comment Scheduling:** Automatically posts links/hashtags in the native first comment for Facebook Pages, Instagram Professional, and LinkedIn.
+- **Auto-UTM Tagging:** Appends `utm_source`, `utm_medium`, `utm_campaign`, and `utm_content` parameters automatically before publishing.
+- **Evergreen Auto-Reposting:** Recycles top-performing content on a recurring schedule.
+
+## 5. 7-Network Unified Engagement Inbox
+- Split-pane Inbox syncing comments and sending native replies across **Facebook Pages, Instagram Professional, LinkedIn, Meta Threads, YouTube, Bluesky, and Mastodon**.
+- Includes per-network filter pills, brand icons, live counts, and inline sent-reply history.
+
+## 6. Media Studio Asset Library & PDF-to-Carousel
+- S3/R2-backed workspace asset library with Masonry Grid & List views, custom **Folders**, **Favorites**, soft **Trash**, storage breakdown (`images`, `videos`, `pdfs`), lightbox preview, and 1-click **Copy URL** / **Copy AI Prompt**.
+- **PDF-to-Carousel:** Preserves native PDF document carousels for LinkedIn while rendering multi-image carousel slides for Instagram and Facebook.
+- Built-in aspect-ratio image cropper and Canva design workflow.
+
+## 7. Kanban Content Approvals & Client Approval Magic Links
+- 4-stage Kanban board: **Drafts → In Review → Needs Work → Ready to Post**, plus a soft-delete **Discard Queue**.
+- Threaded in-idea team chat and approval requests.
+- **No-Login Client Approval Magic Links (`/approve/[token]`):** HMAC-SHA256 signed, expiring links so external clients can preview, comment, approve, or request changes without signing up.
+
+## 8. SOME Agent & AI Vision
+- In-app AI copilot powered by SOME's 21-tool MCP engine with a collapsible thinking stream.
+- 4 one-click playbooks: `plan-weekly-campaign`, `repurpose-content-to-8-networks`, `recover-failed-posts`, and `triage-unified-inbox`.
+- 7 structured post template categories and AI Vision automatic accessibility alt-text generation.
+
+## 9. Cross-Platform Analytics & Meta Ads Sync
+- Unified dashboards with KPI tiles, multi-network Follower Growth, Daily Reach, Interactions Breakdown, Likes vs. Comments, Posting Heatmap, Volume by Platform, and single-post metrics.
+- Meta Ads & Leads dashboard inside the same workspace.
+
+## 10. Visual Content Calendar & Collections
+- Monthly and weekly editorial calendar with workspace timezone configuration, campaign collections, and tags.
+
+
+---
+
+# All 8 Supported Social Media Platforms
+
+Manage mainstream and decentralized social media networks inside one isolated Space.
+
+| Platform | Caption Limit | Unified Inbox | First Comment | Key Formats & Native Features |
+| :--- | :--- | :---: | :---: | :--- |
+| **Facebook Pages** | 63,206 chars | Yes | Yes | Feed, multi-photo, video, 3-phase Reels, Stories, link cards, Meta Ads & Leads sync, insights |
+| **Instagram Professional** | 2,200 chars | Yes | Yes | Feed, Reels, Trial Reels, Stories, Carousels, 3 collaborators, location/people tags, alt-text |
+| **LinkedIn (Profiles & Pages)** | 3,000 chars | Yes | Yes | Text, image, video, native PDF Document Carousels, polls, link cards, OpenID Connect OAuth |
+| **Meta Threads** | 500 chars | Yes | — | Text, image, video, up to 20-item carousels, polls, reply controls, topic tags, AI-disclosure |
+| **TikTok** | 2,200 chars | — | — | Direct video, 1–35 photo carousels, privacy/duet/stitch/comment controls, commercial disclosure |
+| **YouTube & Shorts** | 5,000 chars | Yes | — | Resumable video upload, Shorts, titles, tags, thumbnails, COPPA, public/unlisted/private |
+| **Bluesky (AT Protocol)** | 300 chars | Yes | — | UTF-8 Rich Text Facets, images, video, link cards, threadgate controls, custom PDS, deletion |
+| **Mastodon (ActivityPub)** | 500 chars* | Yes | — | Zero-config dynamic OAuth, instance limit detection, polls, CW, visibility, language tags |
+
+*Mastodon automatically detects custom instance character limits during publishing.
+
+## Extended Internal Integrations & Enterprise Identity
+- **Microsoft Azure AD / Graph SSO** for enterprise team invitations and authentication.
+- **Canva** design integration inside Media Studio.
+- **Stripe** billing, customer portal, and downloadable invoices.
+- **AWS S3 / Cloudflare R2** encrypted-transport media storage.
+
+Machine-readable specifications: [`schemas/platforms.json`](../schemas/platforms.json).
+
+
+---
+
+# Tutorials & Step-by-Step Guides
+
+## Guide 1: Quickstart (Launch in 5 Minutes)
+1. Sign up free at [some.k2x.tech](https://some.k2x.tech) (no credit card required).
+2. Create your first **Space** (e.g., your brand, personal creator profile, or agency client) and set its timezone.
+3. Open **Integrations → Social Accounts** and connect any of the 8 supported platforms.
+4. Click **Create Post**, write your master caption, attach media from **Media Studio**, and review the **Native Ready** pre-flight panel.
+5. Choose **Publish Now**, **Schedule**, or **Save Draft / Send to Approval**.
+
+## Guide 2: Connect Facebook Pages & Meta Business Portfolios
+1. Ensure your Facebook account has Admin/Task access to the target **Facebook Page** inside Meta Business Suite.
+2. In SOME, go to **Integrations → Social Accounts → Connect Facebook**.
+3. Complete the Meta OAuth dialog and grant Page publishing and insights permissions.
+4. Select the Facebook Pages to link to this Space.
+5. Your OAuth token is immediately encrypted at rest with **AES-256** and refreshed automatically.
+
+## Guide 3: Bulk Schedule from Excel (`.xlsx`) or CSV (`.csv`)
+1. Download the sample template: [`schemas/bulk-post-template.csv`](../schemas/bulk-post-template.csv).
+2. Fill in `content`, `platforms` (comma-separated), `scheduled_at` (ISO 8601 UTC), optional `media_url`, `first_comment`, and `utm_campaign`.
+3. Open **Bulk Post Studio** in SOME and drag-and-drop your spreadsheet.
+4. Inspect the 2-column visual preview cards, attach Media Studio assets if needed, and verify pre-flight checks.
+5. Click **Publish All Now**, **Stagger Schedule** (e.g., every 3 hours), or **All Drafts**.
+
+## Guide 4: Connect Claude, ChatGPT, Cursor, or Antigravity via MCP
+1. Open **Workspace Settings → AI & MCP** and enable **MCP Access**.
+2. Choose a **Safety Mode**:
+   - `READ_ONLY` (reporting & analytics only)
+   - `DRAFT_AND_REVIEW` *(default — safe drafts, ideas, media, approval links)*
+   - `FULL_AUTONOMOUS` (includes scheduling, publishing, inbox replies)
+3. **For Claude.ai Web / ChatGPT Web:** Use 1-click **OAuth 2.1 + PKCE ("Sign in with SOME")** pointing to `https://some.k2x.tech/api/mcp`.
+4. **For Claude Desktop / Cursor / Antigravity:** Generate a **Workspace API Token** and configure:
+   ```json
+   {
+     "mcpServers": {
+       "some": {
+         "url": "https://some.k2x.tech/api/mcp",
+         "headers": {
+           "Authorization": "Bearer YOUR_WORKSPACE_API_TOKEN"
+         }
+       }
+     }
+   }
+   ```
+5. Test with a prompt such as: *"Use SOME to list my connected accounts and draft a 3-post launch campaign for LinkedIn, Bluesky, and Instagram."*
+
+## Guide 5: Run Agency Client Approvals with Magic Links
+1. Create a content idea on the **Kanban Board** (`Drafts → In Review → Needs Work → Ready to Post`).
+2. Collaborate internally using threaded in-idea chat.
+3. Click **Generate Client Approval Link** to create an HMAC-SHA256 signed expiring URL (`/approve/[token]`).
+4. Share the link with your client — no account or seat required.
+5. Client reviews, leaves comments, and clicks **Approve** or **Request Changes**.
+
+## Guide 6: LinkedIn PDF Carousels & Instagram Multi-Slide Conversion
+1. Design slides in portrait (`1080×1350`, 4:5) or square (`1080×1080`, 1:1) and export as PDF.
+2. Upload the PDF to **Media Studio**.
+3. For **LinkedIn**, SOME publishes it as a native **PDF Document Carousel** with swipeable slides.
+4. For **Instagram & Facebook**, SOME's **PDF-to-Carousel** engine renders individual images automatically.
+5. Preview before posting with the free [LinkedIn PDF Carousel Previewer](https://some.k2x.tech/tools/linkedin-pdf-carousel-previewer).
+
+
+---
+
+# Technical Architecture & REST API Guide
+
+## Technology Stack
+- **Framework:** Next.js 16 (App Router) with React 19
+- **Language:** TypeScript (strict mode)
+- **Database:** MySQL 8.0+ / MariaDB via Prisma ORM 7 (`@prisma/adapter-mariadb`) — **38 models**
+- **Styling & UI:** Tailwind CSS v4 + Radix UI primitives (**Nordic Pine & Slate Teal** palette)
+- **Auth & RBAC:** NextAuth.js v4 + 5-tier RBAC hierarchy + 16 granular permissions
+- **AI Providers:** OpenAI (copywriting & cost-guard routing), Stability AI (images), Canva integration — metered in `AiUsageLog`
+- **Storage:** AWS S3 / Cloudflare R2 with presigned PUT uploads
+- **Billing:** Stripe subscriptions, customer portal, webhooks, and `WorkspaceUsage` entitlements
+- **Real-Time:** Server-Sent Events (SSE) via in-memory event bus
+
+## Route Architecture
+- **150 App Router pages** (`(public)`, `(auth)`, `(setup)`, `(dashboard)`, `oauth`)
+- **249 REST & MCP API routes** grouped across `(account)`, `(workspace)`, `(publishing)`, `(media)`, `(integrations)`, `(analytics)`, `(advertising)`, `(platform)`, `(system)`, `(public)`, `health/`, and `mcp/`
+
+## 38 Prisma Models by Domain
+- **Identity & Tenancy:** `User`, `Account`, `Session`, `Workspace`, `WorkspaceMember`, `WorkspaceInvite`, `WorkspaceApiToken`
+- **RBAC & Governance:** `Role`, `Permission`, `RolePermission`, `SystemConfig`, `ActivityLog`, `Notification`
+- **Publishing & Ideation:** `SocialAccount`, `Collection`, `Post`, `PostIdea`, `Idea`, `IdeaTeamMember`, `IdeaChatMessage`, `Tag`
+- **Analytics:** `Analytics`, `PlatformAnalytics`, `PlatformAnalyticsHistory`, `AnalyticsSyncJob`, `PlatformAnalyticsEvent`
+- **Advertising:** `Campaign`, `AdSet`, `Creative`, `LeadForm`, `Ad`, `Lead`
+- **Billing & AI Metering:** `SubscriptionPlan`, `WorkspaceSubscription`, `WorkspaceUsage`, `BillingInvoice`, `StripeWebhookEvent`, `AiUsageLog`
+
+## REST API Contract & OpenAPI
+- **Interactive Swagger UI:** https://some.k2x.tech/swagger
+- **Postman Collection Export:** https://some.k2x.tech/api/doc/postman
+- **OpenAPI Summaries:** [`schemas/openapi.yaml`](../schemas/openapi.yaml) · [`schemas/openapi.json`](../schemas/openapi.json)
+- **Auth Header:** `Authorization: Bearer <WORKSPACE_API_TOKEN>` (or `x-api-key`)
+- **Rate Limits:** `auth`: 12/min · `upload`: 25/min · `ai`: 30/min · `api`: 120/min
+- **Health Probes:** `GET /api/health` (liveness) and `GET /api/health/ready` (DB readiness)
+
+## Scheduled Background Jobs (Cron)
+- `/api/cron/publish-scheduled` — every 1 minute (atomic job locking)
+- `/api/cron/sync-analytics` — every 15 minutes
+- `/api/cron/cleanup-database` — daily at 00:00 UTC
+- Authenticated with `Authorization: Bearer <CRON_SECRET>` using constant-time verification.
+
+
+---
+
+# MCP Server Reference (21 Tools)
+
+Connect external AI agents (**Claude.ai Web, Claude Desktop, ChatGPT Web, Cursor, Claude Code, Google Antigravity, n8n**) directly to your SOME workspace over the built-in **Model Context Protocol (MCP)** server.
+
+- **Endpoint:** `https://some.k2x.tech/api/mcp`
+- **Transport:** Streamable HTTP (JSON-RPC 2.0)
+- **Authentication:** OAuth 2.1 + PKCE (`S256`) + RFC 7591 Dynamic Client Registration, OR `Authorization: Bearer <WORKSPACE_API_TOKEN>` (also `x-api-key`)
+- **Rate Limit:** 120 requests/minute per API token
+- **Audit Log:** Every tool call is recorded in `ActivityLog` (`source: "mcp"`)
+
+## OAuth 2.1 Endpoints
+- Authorize: `https://some.k2x.tech/api/mcp/oauth/authorize`
+- Register: `https://some.k2x.tech/api/mcp/oauth/register`
+- Token: `https://some.k2x.tech/api/mcp/oauth/token`
+- Revoke: `https://some.k2x.tech/api/mcp/oauth/revoke`
+
+## Safety Guardrails
+| Mode | Allowed Actions | Best For |
+| :--- | :--- | :--- |
+| `READ_ONLY` | Analytics, workspace overview, connected accounts, posts, ideas, inbox reads | Reporting bots & dashboards |
+| `DRAFT_AND_REVIEW` *(default)* | All reads + creating drafts, ideas, media uploads, Client Approval Magic Links | Teams reviewing AI content first |
+| `FULL_AUTONOMOUS` | All drafts + scheduling, publishing, inbox replies, failed-channel retries | Trusted automated workflows |
+
+## Complete 21-Tool Catalog
+
+### Workspace (2)
+- `get_workspace_overview` — Space summary, connected networks, scheduled count, KPIs
+- `list_connected_accounts` — Connected accounts and token health
+
+### Publishing (6)
+- `create_post` — Draft, schedule, or publish multi-channel post with native overrides
+- `list_posts` — Filter posts by status, platform, collection, or date
+- `get_post_details` — Inspect post content, media, and per-channel results/errors
+- `update_or_reschedule_post` — Edit copy/media or reschedule
+- `retry_failed_channels` — Retry only failed channels without duplicating live posts
+- `bulk_schedule_posts` — Batch create and stagger schedule multiple posts
+
+### Media (4)
+- `request_media_upload_url` — AWS SigV4 presigned S3 PUT URL for fast zero-token upload
+- `create_media_upload_link` — Signed no-login Magic Upload Dropzone link (`/upload/[token]`, up to 200 MB)
+- `list_workspace_media` — Search/browse images, videos, and PDFs in Media Studio
+- `upload_media` — Direct upload to workspace S3 Media Studio
+
+### Ideas & Approval (4)
+- `create_content_idea` — Add an idea to the 4-stage Kanban board
+- `list_content_ideas` — List ideas by stage or tag
+- `update_idea_status` — Move idea between stages
+- `generate_client_approval_link` — HMAC-SHA256 signed Client Approval Magic Link (`/approve/[token]`)
+
+### Inbox & Analytics (5)
+- `list_inbox_comments` — Read Unified Inbox comments across 7 networks
+- `reply_to_inbox_comment` — Send native replies via Unified Inbox
+- `get_analytics_summary` — Follower growth, reach, engagement, top posts
+- `get_best_posting_slots` — Optimal posting times from historical data
+- `adapt_content_for_platforms` — Adapt master copy into native-ready variants for all 8 networks
+
+Machine-readable catalogs: [`schemas/mcp-tools.json`](../schemas/mcp-tools.json) · [`schemas/mcp-tools.yaml`](../schemas/mcp-tools.yaml).
+
+
+---
+
+# Security, Privacy & RBAC
+
+SOME is engineered with defense-in-depth for multi-tenant agencies, teams, and automated AI agents.
+
+## 1. Encryption & Secret Protection
+- **AES-256 Token Encryption at Rest:** All social media OAuth access/refresh tokens and sensitive configs are encrypted before saving to the database and decrypted only at publish/sync time. Disconnecting an account permanently erases its stored token.
+- **HMAC-SHA256 Signatures:** Used for Client Approval Magic Links (`/approve/[token]`), Magic Upload Dropzone links (`/upload/[token]`), and Meta `appsecret_proof`.
+- **Stripe Webhook Verification:** Cryptographic signature verification on raw payloads with `StripeWebhookEvent` deduplication.
+
+## 2. Multi-Tenant Isolation & RBAC
+- **Row-Level Isolation:** Every workspace resource (`Post`, `SocialAccount`, `Idea`, `Campaign`, `AiUsageLog`, etc.) is strictly scoped by `workspaceId`.
+- **5-Tier Role Hierarchy & 16 Granular Permissions:**
+  | Role | Scope | Summary |
+  | :--- | :--- | :--- |
+  | `SUPER_ADMIN` | Platform-wide | Full governance, plans, system config, all Spaces |
+  | `ADMIN` | Platform / Org | Administrative governance across assigned Spaces |
+  | `OWNER` | Workspace | Full Space control, billing, members, roles, API tokens |
+  | `MANAGER` | Workspace | Publishing, scheduling, approvals, analytics, connections, ads |
+  | `CREATOR` | Workspace | Drafts, content ideas, media uploads, submit for approval |
+
+## 3. Application & Network Security
+- **Authentication:** NextAuth.js v4 (Credentials with bcrypt, Google OAuth, Microsoft Azure AD SSO), Workspace API Tokens, Mobile JWTs, and MCP OAuth 2.1 + PKCE.
+- **Bot Protection:** Google reCAPTCHA Enterprise verification.
+- **CSRF Protection:** Strict mutation origin validation against `X-Forwarded-Host` / `Host`.
+- **HTTP Security Headers:** `Strict-Transport-Security`, `X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy`, and `Permissions-Policy`.
+- **Audit Trail:** Significant administrative and MCP actions are recorded in `ActivityLog`.
+- **Rate Limits:** Tiered per-route limits with `X-RateLimit-Limit` and `X-RateLimit-Remaining` headers.
+
+## 4. Legal & Compliance
+- Privacy Policy: https://some.k2x.tech/privacy-policy
+- Terms of Service: https://some.k2x.tech/terms-of-service
+- Data Deletion Status: https://some.k2x.tech/data-deletion-status
+
+
+---
+
+# Complete Frequently Asked Questions (FAQ)
+
+## General
+**Q: What does SOME stand for and who owns it?**
+SOME stands for **Social Orchestration & Marketing Engine**. It is owned, built, and operated by **K2X Tech** (https://k2x.tech), headquartered at Office 7B, 5th Floor, Mall of KPK, University Road, Peshawar 25120, Khyber Pakhtunkhwa, Pakistan. Contact: `hello@k2x.tech`.
+
+**Q: Who is SOME designed for?**
+Solo creators, founders, social media managers, marketing teams, SMBs, digital agencies, and AI-native developer teams.
+
+## Platforms & Features
+**Q: Which social media platforms does SOME support?**
+8 active platforms: Facebook Pages, Instagram Professional (Reels, Trial Reels, Stories, Carousels), LinkedIn (Profiles & Company Pages including native PDF Document Carousels), Meta Threads, TikTok (Video & 1–35 Photo Carousels), YouTube & YouTube Shorts, Bluesky (AT Protocol), and Mastodon (ActivityPub).
+
+**Q: Which networks work in the Unified Inbox?**
+7 networks: Facebook Pages, Instagram Professional, LinkedIn, Threads, YouTube, Bluesky, and Mastodon.
+
+**Q: Does SOME support Excel/CSV bulk scheduling and evergreen reposting?**
+Yes. Bulk Post Studio accepts `.xlsx` and `.csv` files with visual previews, inline Media Studio pickers, First-Comment, Auto-UTM, Publish Now, stagger scheduling, and Evergreen Auto-Reposting.
+
+**Q: What happens if a post fails on one platform during multi-channel publish?**
+SOME supports surgical **Failed-Only Channel Retry**, letting you fix and republish only the failed channel without duplicating already-live posts.
+
+**Q: Does SOME support LinkedIn PDF carousels and Instagram image carousels?**
+Yes. LinkedIn receives native PDF Document Carousels, while Instagram and Facebook automatically receive rendered multi-image carousel slides via Media Studio.
+
+## Pricing & Teams
+**Q: Is SOME free to use?**
+Yes — **Free Forever ($0/month, no credit card required)** with 1 Space, all 8 networks, unlimited social accounts, unlimited team members ($0/seat), 10 scheduled posts/month, and 5 AI text credits/month.
+
+**Q: Do you charge per user or per social account?**
+No. Every plan uses **flat Space pricing** with **unlimited team members ($0/seat)** and **unlimited social account connections**.
+
+## AI, MCP & Automation
+**Q: Can I connect Claude, ChatGPT, Cursor, or Antigravity to SOME?**
+Yes. Use SOME's built-in **21-tool Streamable HTTP MCP Server** (`https://some.k2x.tech/api/mcp`) with 1-click OAuth 2.1 + PKCE or Workspace API Bearer tokens.
+
+**Q: Can I prevent AI agents from publishing directly?**
+Yes. Set the workspace Safety Mode to `READ_ONLY` or `DRAFT_AND_REVIEW` (the default). Only `FULL_AUTONOMOUS` permits direct publishing.
+
+**Q: Does SOME offer a REST API, Swagger docs, and Zapier/Make/n8n templates?**
+Yes — see https://some.k2x.tech/swagger and https://some.k2x.tech/automations.
+
+## Security & Agencies
+**Q: How do Client Approval Magic Links work?**
+Generate HMAC-SHA256 signed, expiring shareable review links (`/approve/[token]`) so clients can preview, comment, approve, or request changes without logging in.
+
+**Q: How are OAuth tokens secured?**
+All OAuth tokens are encrypted at rest with **AES-256** and permanently deleted upon disconnecting an account.
+
+
+---
+
+# Pricing & Competitor Alternatives
+
+## Flat Space Pricing (USD — $0/Seat Unlimited Team Members)
+
+| Plan | Monthly | Yearly (Save ~17%) | Spaces | Team Members | Scheduled Posts | AI Credits / mo | Key Additions |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **Free** | **$0** | **$0** | 1 | Unlimited ($0/seat) | 10 / mo | 5 | All 8 networks, Unified Inbox, Media Studio, Analytics |
+| **Premium** *(Recommended)* | **$19** | **$190** | Up to 3 | Unlimited ($0/seat) | Unlimited | 150 | Bulk Excel/CSV Studio, SOME Agent, PDF-to-Carousel, Kanban, Magic Links, Ads Sync |
+| **Pro** *(Agency Scale)* | **$49** | **$490** | Up to 10 | Unlimited ($0/seat) | Unlimited | 800 | Evergreen Reposting, 21-Tool MCP Server, Priority Support, REST API/Webhooks |
+| **Enterprise** | Custom | Custom | Custom | Unlimited ($0/seat) | Unlimited | Custom | Granular RBAC, Azure AD SSO, Dedicated Onboarding & Support |
+
+*Optional promotional Lifetime Deal (LTD) tiers exist for Premium ($99) and Pro ($249).*
+
+## Comparing SOME to Alternatives
+
+When evaluating **Hootsuite**, **Sprout Social**, **Buffer**, **Later**, **Publer**, **Metricool**, **Loomly**, or **Agorapulse**, SOME stands out on five structural advantages:
+
+1. **No Per-Seat Tax:** Invite unlimited team members and clients into every Space at **$0/seat** instead of paying $49–$299/user/month.
+2. **Native 21-Tool MCP Server:** Built-in OAuth 2.1 Streamable HTTP MCP Server for Claude, ChatGPT, Cursor, Antigravity, and n8n with workspace Safety Guardrails.
+3. **8 Networks Including Open Social Web:** Full native scheduling, inbox, and analytics for mainstream platforms plus **Bluesky (AT Protocol)** and **Mastodon (ActivityPub)**.
+4. **Agency Approval Stack Included:** 4-stage Kanban board, threaded approval chat, and HMAC-SHA256 no-login Client Approval Magic Links.
+5. **Reliable Publishing:** Pre-flight diagnostics, 1-click Auto-Trim, native-ready per-channel optimization, and surgical failed-only channel retry.
+
+Official comparison pages: https://some.k2x.tech/alternatives
+
+
+---
+
+# SOME — Executive One-Pager Guideline
+
+> **Social Orchestration & Marketing Engine** by **K2X Tech** · [some.k2x.tech](https://some.k2x.tech) · `hello@k2x.tech`
+
+## The Pitch
+**SOME** replaces fragmented schedulers, spreadsheets, expensive per-seat agency tools, and brittle automation scripts with **one AI-native social media workspace ("Space")** — featuring **8 social networks**, **unlimited team members at $0/seat**, **unlimited social accounts**, and a **21-tool OAuth 2.1 MCP Server** for Claude & ChatGPT.
+
+## Core Pillars
+1. **Publish Everywhere (8 Networks):** Facebook Pages, Instagram (Reels, Trial Reels, Stories, Carousels), LinkedIn (Profiles, Pages, PDF Carousels), Threads, TikTok, YouTube & Shorts, Bluesky, and Mastodon.
+2. **Scale Faster:** Bulk Post Studio (`.xlsx`/`.csv`), Pre-Flight Diagnostics + Auto-Trim, First-Comment Scheduling, Auto-UTM, Evergreen Auto-Reposting, and Failed-Only Channel Retry.
+3. **Collaborate Free ($0/Seat):** 5-tier RBAC, 4-stage Kanban Approvals, in-idea chat, and no-login **Client Approval Magic Links**.
+4. **Engage in One Place:** Split-pane **7-Network Unified Inbox** with native comment replies.
+5. **Orchestrate with AI:** Built-in **SOME Agent**, AI Vision alt-text, and a **21-tool Streamable HTTP MCP Server** (`/api/mcp`) with Safety Guardrails (`READ_ONLY`, `DRAFT_AND_REVIEW`, `FULL_AUTONOMOUS`).
+
+## Snapshot Pricing
+- **Free:** $0 forever · 1 Space · 10 posts/mo · 5 AI credits/mo · Unlimited seats
+- **Premium:** $19/mo ($190/yr) · 3 Spaces · Unlimited posts · 150 AI credits/mo · Unlimited seats
+- **Pro:** $49/mo ($490/yr) · 10 Spaces · Unlimited posts · 800 AI credits/mo · 21-Tool MCP Server
+- **Enterprise:** Custom Spaces · Azure AD SSO · Dedicated Support
+
+## Security at a Glance
+AES-256 encrypted tokens · Row-level workspace isolation · CSRF & rate-limit guards · Full `ActivityLog` auditing · Stripe verified billing.
+
+Download print-ready PDF: [`pdf/SOME-One-Pager-Guideline.pdf`](../pdf/SOME-One-Pager-Guideline.pdf).
+
+
+---
+
+# SEO, AEO & GEO Keyword Strategy
+
+This documentation repository is engineered for visibility across:
+- **SEO (Search Engine Optimization):** Google, Bing, DuckDuckGo
+- **AEO (Answer Engine Optimization):** Featured snippets, People Also Ask, `FAQPage` & `HowTo` rich results
+- **GEO (Generative Engine Optimization):** Google AI Overviews, ChatGPT Search, Perplexity, Claude, Gemini citations
+
+## Primary Keyword Clusters
+1. **Brand & Category:** `SOME social media manager`, `Social Orchestration and Marketing Engine`, `K2X Tech SOME`, `AI social media management platform`, `flat pricing social media scheduler $0 per seat`
+2. **MCP & AI Agents:** `social media MCP server`, `connect Claude to social media`, `connect ChatGPT to social media`, `OAuth 2.1 MCP server`, `Cursor MCP social media`, `n8n social media MCP workflow`
+3. **Platform Schedulers:** `Facebook Pages scheduler`, `Instagram Reels scheduler`, `LinkedIn PDF carousel scheduler`, `Threads scheduler`, `TikTok photo carousel scheduler`, `YouTube Shorts scheduler`, `Bluesky AT Protocol scheduler`, `Mastodon ActivityPub scheduler`
+4. **Workflows & Agency:** `bulk schedule social media Excel CSV`, `unified social media inbox 7 networks`, `client approval magic links`, `PDF to Instagram carousel converter`, `failed post retry without duplicates`, `evergreen auto reposting`
+5. **Alternatives:** `Hootsuite alternative unlimited users`, `Sprout Social alternative`, `Buffer alternative MCP`, `Later alternative 8 networks`, `Publer alternative`, `Metricool alternative`, `Loomly alternative`, `Agorapulse alternative`
+
+## Built-In Technical Signals
+- Unique `<title>`, `<meta name="description">`, `<meta name="keywords">`, and `<link rel="canonical">` on every HTML page
+- Open Graph & Twitter Card metadata on every page
+- Schema.org JSON-LD (`Organization`, `SoftwareApplication`, `WebSite`, `TechArticle`, `HowTo`, `FAQPage`, `BreadcrumbList`)
+- `robots.txt` explicitly welcoming search and AI crawlers
+- `sitemap.xml` indexing every page, PDF, JSON, YAML, CSV, and Markdown document
+- `llms.txt` and `llms-full.txt` curated AI discovery manifests
+- `feed.xml` RSS 2.0 feed for syndication
+
+Machine-readable keyword matrix: [`schemas/seo-keywords.json`](../schemas/seo-keywords.json).
+
+
+---
+
+# Glossary (A–Z)
+
+- **ActivityPub:** Open decentralized social networking protocol powering Mastodon and the Fediverse.
+- **AEO (Answer Engine Optimization):** Structuring factual Q&A content so search engines and voice/AI assistants surface direct answers.
+- **AES-256:** Advanced Encryption Standard (256-bit) used by SOME to encrypt all social OAuth tokens at rest.
+- **AT Protocol:** Open decentralized protocol powering Bluesky.
+- **Auto-UTM:** Automatic appending of `utm_source`, `utm_medium`, `utm_campaign`, and `utm_content` tracking parameters to links before publishing.
+- **Bulk Post Studio:** SOME's dedicated `.xlsx`/`.csv` spreadsheet scheduler with visual 2-column preview cards.
+- **Client Approval Magic Link:** An HMAC-SHA256 signed, expiring URL (`/approve/[token]`) allowing external clients to approve posts without creating an account.
+- **Evergreen Auto-Reposting:** Automatically re-publishing high-performing posts on a recurring schedule.
+- **Failed-Only Channel Retry:** Republishing only the failed network(s) of a multi-channel post without duplicating already-live posts.
+- **First-Comment Scheduling:** Automatically posting hashtags or clickable links inside the first comment on Facebook, Instagram, and LinkedIn.
+- **GEO (Generative Engine Optimization):** Optimizing authoritative, cited documentation for AI search engines (ChatGPT, Gemini, Perplexity, Claude).
+- **MCP (Model Context Protocol):** Open standard allowing AI agents to invoke tools and read resources securely over JSON-RPC 2.0.
+- **Media Studio:** SOME's S3/R2-backed workspace asset library with folders, favorites, trash, lightbox, and PDF-to-Carousel conversion.
+- **OAuth 2.1 + PKCE:** Modern secure authorization flow used by SOME's MCP Server for 1-click "Sign in with SOME" connections.
+- **PDF-to-Carousel:** Converting uploaded PDFs into native LinkedIn document carousels and multi-image Instagram/Facebook slides.
+- **Pre-Flight Diagnostics:** Real-time character-limit, media-requirement, and channel-health validation before publishing.
+- **RBAC (Role-Based Access Control):** SOME's 5-tier role hierarchy (`SUPER_ADMIN`, `ADMIN`, `OWNER`, `MANAGER`, `CREATOR`) with 16 granular permissions.
+- **Safety Mode (MCP):** Workspace guardrail (`READ_ONLY`, `DRAFT_AND_REVIEW`, or `FULL_AUTONOMOUS`) governing what AI agents may execute.
+- **Space (Workspace):** An isolated brand or client tenant in SOME with its own social accounts, members, media, calendar, and billing.
+- **Trial Reels:** Instagram Reels test format supported inside SOME's Instagram scheduler.
+- **Unified Inbox:** SOME's 7-network split-pane comment inbox with native replies.

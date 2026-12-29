@@ -1,0 +1,23 @@
+# Glossary (A–Z)
+
+- **ActivityPub:** Open decentralized social networking protocol powering Mastodon and the Fediverse.
+- **AEO (Answer Engine Optimization):** Structuring factual Q&A content so search engines and voice/AI assistants surface direct answers.
+- **AES-256:** Advanced Encryption Standard (256-bit) used by SOME to encrypt all social OAuth tokens at rest.
+- **AT Protocol:** Open decentralized protocol powering Bluesky.
+- **Auto-UTM:** Automatic appending of `utm_source`, `utm_medium`, `utm_campaign`, and `utm_content` tracking parameters to links before publishing.
+- **Bulk Post Studio:** SOME's dedicated `.xlsx`/`.csv` spreadsheet scheduler with visual 2-column preview cards.
+- **Client Approval Magic Link:** An HMAC-SHA256 signed, expiring URL (`/approve/[token]`) allowing external clients to approve posts without creating an account.
+- **Evergreen Auto-Reposting:** Automatically re-publishing high-performing posts on a recurring schedule.
+- **Failed-Only Channel Retry:** Republishing only the failed network(s) of a multi-channel post without duplicating already-live posts.
+- **First-Comment Scheduling:** Automatically posting hashtags or clickable links inside the first comment on Facebook, Instagram, and LinkedIn.
+- **GEO (Generative Engine Optimization):** Optimizing authoritative, cited documentation for AI search engines (ChatGPT, Gemini, Perplexity, Claude).
+- **MCP (Model Context Protocol):** Open standard allowing AI agents to invoke tools and read resources securely over JSON-RPC 2.0.
+- **Media Studio:** SOME's S3/R2-backed workspace asset library with folders, favorites, trash, lightbox, and PDF-to-Carousel conversion.
+- **OAuth 2.1 + PKCE:** Modern secure authorization flow used by SOME's MCP Server for 1-click "Sign in with SOME" connections.
+- **PDF-to-Carousel:** Converting uploaded PDFs into native LinkedIn document carousels and multi-image Instagram/Facebook slides.
+- **Pre-Flight Diagnostics:** Real-time character-limit, media-requirement, and channel-health validation before publishing.
+- **RBAC (Role-Based Access Control):** SOME's 5-tier role hierarchy (`SUPER_ADMIN`, `ADMIN`, `OWNER`, `MANAGER`, `CREATOR`) with 16 granular permissions.
+- **Safety Mode (MCP):** Workspace guardrail (`READ_ONLY`, `DRAFT_AND_REVIEW`, or `FULL_AUTONOMOUS`) governing what AI agents may execute.
+- **Space (Workspace):** An isolated brand or client tenant in SOME with its own social accounts, members, media, calendar, and billing.
+- **Trial Reels:** Instagram Reels test format supported inside SOME's Instagram scheduler.
+- **Unified Inbox:** SOME's 7-network split-pane comment inbox with native replies.

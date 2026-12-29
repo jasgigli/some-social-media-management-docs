@@ -1,0 +1,9 @@
+{
+  "name": "SOME — Public Documentation",
+  "short_name": "SOME Docs",
+  "description": "Complete A-to-Z public documentation for SOME (Social Orchestration & Marketing Engine) by K2X Tech.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f9f8",
+  "theme_color": "#0f766e"
+}

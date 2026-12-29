@@ -1,0 +1,430 @@
+{
+  "generatedAt": "2026-12-29",
+  "siteUrl": "https://k2xtech.github.io/some-social-media-management-docs",
+  "pageCount": 32,
+  "pages": [
+    {
+      "path": "index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/",
+      "category": "Overview",
+      "title": "SOME Documentation — AI Social Media Management & 21-Tool MCP Server",
+      "description": "Official A-to-Z public documentation for SOME (Social Orchestration & Marketing Engine) by K2X Tech. Guides, tutorials, 8 social platforms, 21-tool MCP server, REST API, PDFs, JSON/YAML specs, and FAQ.",
+      "keywords": [
+        "SOME social media manager",
+        "Social Orchestration and Marketing Engine",
+        "AI social media management docs",
+        "social media MCP server",
+        "flat pricing social media scheduler",
+        "K2X Tech"
+      ]
+    },
+    {
+      "path": "what-is-some/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/what-is-some/",
+      "category": "Overview",
+      "title": "What is SOME? — Social Orchestration & Marketing Engine Explained",
+      "description": "Learn what SOME (Social Orchestration & Marketing Engine) is, who built it (K2X Tech), who it is designed for, and how it replaces expensive per-seat social media schedulers.",
+      "keywords": [
+        "what is SOME",
+        "Social Orchestration and Marketing Engine",
+        "K2X Tech",
+        "AI social media manager"
+      ]
+    },
+    {
+      "path": "features/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/features/",
+      "category": "Overview",
+      "title": "Features A–Z — Complete Capabilities of SOME",
+      "description": "Explore every feature in SOME: Master-to-Platform Composer, Bulk Excel/CSV Studio, 7-network Unified Inbox, Media Studio, PDF-to-Carousel, Kanban Approvals, Client Magic Links, SOME Agent & Analytics.",
+      "keywords": [
+        "social media management features",
+        "bulk post studio",
+        "unified social inbox",
+        "PDF to carousel",
+        "client approval magic links"
+      ]
+    },
+    {
+      "path": "platforms/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/",
+      "category": "Platforms",
+      "title": "All 8 Supported Social Media Platforms — Specs & Limits",
+      "description": "Compare character limits, supported media formats, Unified Inbox availability, and native publishing features for all 8 social networks supported by SOME.",
+      "keywords": [
+        "supported social platforms",
+        "social media character limits",
+        "8 network scheduler",
+        "Bluesky Mastodon Threads scheduler"
+      ]
+    },
+    {
+      "path": "platforms/facebook/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/facebook/",
+      "category": "Platforms",
+      "title": "Facebook Pages Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze Facebook Pages posts using SOME. Caption limit: 63206 chars, Meta Graph API v22.0, formats: Text, Single Image, Multi-Photo, Video, 3-Phase Reels, Photo/Video Stories, Link Attachments.",
+      "keywords": [
+        "Facebook Pages scheduler",
+        "facebook automation",
+        "Facebook Pages API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "platforms/instagram/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/instagram/",
+      "category": "Platforms",
+      "title": "Instagram Professional Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze Instagram Professional posts using SOME. Caption limit: 2200 chars, Meta Graph API v22.0 (Instagram Content Publishing), formats: Feed Posts, Reels, Trial Reels, Stories, Multi-Item Carousels.",
+      "keywords": [
+        "Instagram Professional scheduler",
+        "instagram automation",
+        "Instagram Professional API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "platforms/linkedin/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/linkedin/",
+      "category": "Platforms",
+      "title": "LinkedIn (Profiles & Company Pages) Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze LinkedIn (Profiles & Company Pages) posts using SOME. Caption limit: 3000 chars, LinkedIn Community Management & OpenID Connect API, formats: Text, Images, Video, Native PDF Document Carousels, Native Polls, Article Link Cards.",
+      "keywords": [
+        "LinkedIn (Profiles & Company Pages) scheduler",
+        "linkedin automation",
+        "LinkedIn (Profiles & Company Pages) API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "platforms/threads/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/threads/",
+      "category": "Platforms",
+      "title": "Threads (Meta Threads) Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze Threads (Meta Threads) posts using SOME. Caption limit: 500 chars, Meta Threads Graph API, formats: Text, Image, Video, Up to 20-Item Carousels, Native Polls.",
+      "keywords": [
+        "Threads (Meta Threads) scheduler",
+        "threads automation",
+        "Threads (Meta Threads) API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "platforms/tiktok/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/tiktok/",
+      "category": "Platforms",
+      "title": "TikTok Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze TikTok posts using SOME. Caption limit: 2200 chars, TikTok Content Posting API, formats: Direct Video, 1-35 Photo Carousels.",
+      "keywords": [
+        "TikTok scheduler",
+        "tiktok automation",
+        "TikTok API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "platforms/youtube/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/youtube/",
+      "category": "Platforms",
+      "title": "YouTube & YouTube Shorts Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze YouTube & YouTube Shorts posts using SOME. Caption limit: 5000 chars, YouTube Data API v3, formats: Standard Videos (Resumable Upload), YouTube Shorts.",
+      "keywords": [
+        "YouTube & YouTube Shorts scheduler",
+        "youtube automation",
+        "YouTube & YouTube Shorts API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "platforms/bluesky/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/bluesky/",
+      "category": "Platforms",
+      "title": "Bluesky (AT Protocol) Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze Bluesky (AT Protocol) posts using SOME. Caption limit: 300 chars, AT Protocol (XRPC), formats: Text, Images, Video, Link Cards.",
+      "keywords": [
+        "Bluesky (AT Protocol) scheduler",
+        "bluesky automation",
+        "Bluesky (AT Protocol) API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "platforms/mastodon/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/platforms/mastodon/",
+      "category": "Platforms",
+      "title": "Mastodon (Federated ActivityPub) Scheduler & API Guide — SOME Documentation",
+      "description": "How to schedule, publish, optimize, and analyze Mastodon (Federated ActivityPub) posts using SOME. Caption limit: 500 chars, Mastodon REST API (ActivityPub), formats: Text, Images, Video, Native Polls.",
+      "keywords": [
+        "Mastodon (Federated ActivityPub) scheduler",
+        "mastodon automation",
+        "Mastodon (Federated ActivityPub) API",
+        "SOME social media manager"
+      ]
+    },
+    {
+      "path": "tutorials/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/tutorials/",
+      "category": "Tutorials",
+      "title": "Tutorials & Step-by-Step Guides — SOME Documentation",
+      "description": "Follow step-by-step tutorials for quickstart, Facebook Pages, Excel/CSV bulk scheduling, Claude/ChatGPT MCP setup, client approvals, and LinkedIn PDF carousels.",
+      "keywords": [
+        "SOME tutorials",
+        "social media scheduler guide",
+        "MCP setup tutorial",
+        "bulk scheduling tutorial"
+      ]
+    },
+    {
+      "path": "tutorials/quickstart/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/tutorials/quickstart/",
+      "category": "Tutorials",
+      "title": "5-Minute Quickstart Guide — SOME Documentation",
+      "description": "Create your free Space, connect your first social accounts, and publish your first multi-channel post in 5 minutes.",
+      "keywords": [
+        "5-Minute Quickstart Guide",
+        "SOME tutorial",
+        "step-by-step guide",
+        "social media automation"
+      ]
+    },
+    {
+      "path": "tutorials/connect-facebook-pages/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/tutorials/connect-facebook-pages/",
+      "category": "Tutorials",
+      "title": "How to Connect Facebook Pages & Meta Business — SOME Documentation",
+      "description": "Step-by-step instructions to link Facebook Pages, grant Meta Graph v22.0 publishing permissions, and avoid common Business Portfolio issues.",
+      "keywords": [
+        "How to Connect Facebook Pages & Meta Business",
+        "SOME tutorial",
+        "step-by-step guide",
+        "social media automation"
+      ]
+    },
+    {
+      "path": "tutorials/bulk-excel-csv-scheduling/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/tutorials/bulk-excel-csv-scheduling/",
+      "category": "Tutorials",
+      "title": "Bulk Schedule Social Media from Excel (.xlsx) or CSV — SOME Documentation",
+      "description": "Learn how to prepare, upload, preview, and stagger-schedule dozens of posts at once using SOME's Bulk Post Studio.",
+      "keywords": [
+        "Bulk Schedule Social Media from Excel (.xlsx) or CSV",
+        "SOME tutorial",
+        "step-by-step guide",
+        "social media automation"
+      ]
+    },
+    {
+      "path": "tutorials/connect-claude-chatgpt-mcp/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/tutorials/connect-claude-chatgpt-mcp/",
+      "category": "Tutorials",
+      "title": "Connect Claude, ChatGPT, Cursor & Antigravity via MCP — SOME Documentation",
+      "description": "Configure SOME's native 21-tool OAuth 2.1 Streamable HTTP MCP Server for AI agents with safe workspace guardrails.",
+      "keywords": [
+        "Connect Claude, ChatGPT, Cursor & Antigravity via MCP",
+        "SOME tutorial",
+        "step-by-step guide",
+        "social media automation"
+      ]
+    },
+    {
+      "path": "tutorials/client-approval-magic-links/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/tutorials/client-approval-magic-links/",
+      "category": "Tutorials",
+      "title": "Agency Client Approval Magic Links Workflow — SOME Documentation",
+      "description": "Run frictionless content approvals using SOME's 4-stage Kanban board and HMAC-SHA256 no-login Client Approval Magic Links.",
+      "keywords": [
+        "Agency Client Approval Magic Links Workflow",
+        "SOME tutorial",
+        "step-by-step guide",
+        "social media automation"
+      ]
+    },
+    {
+      "path": "tutorials/linkedin-pdf-carousel-guide/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/tutorials/linkedin-pdf-carousel-guide/",
+      "category": "Tutorials",
+      "title": "LinkedIn PDF Carousel & Instagram Slide Guide — SOME Documentation",
+      "description": "Specs and workflow for publishing native LinkedIn PDF Document Carousels and auto-converting PDFs into Instagram carousel images.",
+      "keywords": [
+        "LinkedIn PDF Carousel & Instagram Slide Guide",
+        "SOME tutorial",
+        "step-by-step guide",
+        "social media automation"
+      ]
+    },
+    {
+      "path": "technical/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/technical/",
+      "category": "Technical",
+      "title": "Technical Documentation Hub — Architecture, API, MCP & Security",
+      "description": "Deep technical documentation for SOME: Next.js 16 architecture, 38 Prisma models, 249 REST/MCP API routes, 21-tool MCP server, AES-256 security, RBAC, and deployment.",
+      "keywords": [
+        "SOME technical docs",
+        "Next.js 16 SaaS architecture",
+        "MCP server docs",
+        "OpenAPI Swagger"
+      ]
+    },
+    {
+      "path": "technical/architecture/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/technical/architecture/",
+      "category": "Technical",
+      "title": "System Architecture — SOME Technical Documentation",
+      "description": "Overview of SOME's multi-tenant Next.js 16 App Router architecture, 38 Prisma 7 database models, domain services, AI cost-guard, and MCP subsystem.",
+      "keywords": [
+        "SOME architecture",
+        "multi-tenant SaaS",
+        "Prisma 7 schema",
+        "Next.js 16"
+      ]
+    },
+    {
+      "path": "technical/rest-api/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/technical/rest-api/",
+      "category": "Technical",
+      "title": "REST API & OpenAPI / Swagger Reference — SOME",
+      "description": "Explore SOME's 249 REST API routes, authentication contract, rate limits, health checks, and downloadable OpenAPI 3.0.3 JSON/YAML specifications.",
+      "keywords": [
+        "SOME REST API",
+        "OpenAPI YAML",
+        "Swagger UI",
+        "Postman collection"
+      ]
+    },
+    {
+      "path": "technical/mcp-server/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/technical/mcp-server/",
+      "category": "Technical",
+      "title": "MCP Server Reference (21 Tools & OAuth 2.1) — SOME",
+      "description": "Complete reference for SOME's built-in Streamable HTTP JSON-RPC 2.0 MCP Server at /api/mcp with OAuth 2.1 + PKCE, Safety Modes, and all 21 tools.",
+      "keywords": [
+        "MCP server",
+        "Model Context Protocol",
+        "21 MCP tools",
+        "OAuth 2.1 PKCE",
+        "Claude MCP",
+        "ChatGPT MCP"
+      ]
+    },
+    {
+      "path": "technical/security-privacy/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/technical/security-privacy/",
+      "category": "Technical",
+      "title": "Security, Encryption & Privacy — SOME Documentation",
+      "description": "How SOME protects workspace data and social OAuth tokens with AES-256 encryption, HMAC-SHA256 signatures, row-level tenant isolation, CSRF checks, and audit logs.",
+      "keywords": [
+        "AES-256 social media security",
+        "OAuth token encryption",
+        "multi-tenant isolation",
+        "GDPR data deletion"
+      ]
+    },
+    {
+      "path": "technical/roles-rbac-workflows/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/technical/roles-rbac-workflows/",
+      "category": "Technical",
+      "title": "Roles, RBAC Matrix & Background Workflows — SOME",
+      "description": "5-tier RBAC hierarchy, 16 granular permissions, cron publishing/analytics queues, Stripe billing, and AI usage metering in SOME.",
+      "keywords": [
+        "RBAC roles",
+        "social media team permissions",
+        "cron publishing",
+        "Stripe billing"
+      ]
+    },
+    {
+      "path": "technical/deployment-guide/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/technical/deployment-guide/",
+      "category": "Technical",
+      "title": "Deployment & Operations Guide — SOME",
+      "description": "Production deployment checklist for SOME: Node.js 22+, Prisma 7, environment variables, OAuth callbacks, PM2, Vercel Cron, Nginx headers, and health checks.",
+      "keywords": [
+        "SOME deployment",
+        "PM2 Next.js",
+        "Vercel Cron",
+        "OAuth callback URLs"
+      ]
+    },
+    {
+      "path": "pricing/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/pricing/",
+      "category": "Pricing",
+      "title": "Pricing — Flat Space Plans with $0/Seat Unlimited Teams",
+      "description": "SOME pricing in USD: Free forever ($0), Premium ($19/mo or $190/yr), Pro ($49/mo or $490/yr), and custom Enterprise. Unlimited team members and social accounts on every plan.",
+      "keywords": [
+        "SOME pricing",
+        "$0 per seat social media scheduler",
+        "unlimited team members social media",
+        "free social media scheduler"
+      ]
+    },
+    {
+      "path": "alternatives/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/alternatives/",
+      "category": "Comparisons",
+      "title": "SOME Alternatives Comparison — vs Hootsuite, Sprout Social, Buffer & More",
+      "description": "Compare SOME against Hootsuite, Sprout Social, Buffer, Later, Publer, Metricool, Loomly, and Agorapulse on pricing, seats, AI MCP server, and 8-network support.",
+      "keywords": [
+        "Hootsuite alternative",
+        "Sprout Social alternative",
+        "Buffer alternative",
+        "Later alternative",
+        "Publer alternative",
+        "Metricool alternative",
+        "Loomly alternative",
+        "Agorapulse alternative"
+      ]
+    },
+    {
+      "path": "faq/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/faq/",
+      "category": "FAQ",
+      "title": "Complete FAQ — SOME (Social Orchestration & Marketing Engine)",
+      "description": "Frequently asked questions about SOME: pricing, $0/seat teams, 8 platforms, Claude/ChatGPT MCP server, Excel/CSV bulk scheduling, client approvals, and AES-256 security.",
+      "keywords": [
+        "SOME FAQ",
+        "social media scheduler FAQ",
+        "MCP server FAQ",
+        "flat pricing FAQ"
+      ]
+    },
+    {
+      "path": "glossary/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/glossary/",
+      "category": "Reference",
+      "title": "Glossary A–Z — Social Media, MCP, OAuth & AI Marketing Terms",
+      "description": "Clear definitions for ActivityPub, AEO, AES-256, AT Protocol, Auto-UTM, Bulk Post Studio, Client Approval Magic Links, GEO, MCP, OAuth 2.1, PDF-to-Carousel, and RBAC.",
+      "keywords": [
+        "social media glossary",
+        "MCP glossary",
+        "AEO GEO definitions"
+      ]
+    },
+    {
+      "path": "one-pager/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/one-pager/",
+      "category": "Overview",
+      "title": "One-Pager Guideline — SOME Executive Summary",
+      "description": "Printable one-page executive guideline for SOME (Social Orchestration & Marketing Engine) by K2X Tech. Download as PDF.",
+      "keywords": [
+        "SOME one pager",
+        "executive summary PDF",
+        "social media platform fact sheet"
+      ]
+    },
+    {
+      "path": "downloads/index.html",
+      "url": "https://k2xtech.github.io/some-social-media-management-docs/downloads/",
+      "category": "Reference",
+      "title": "Downloads Center — PDFs, JSON, YAML, CSV & Markdown Specs",
+      "description": "Download all SOME documentation assets: 5 print-ready PDFs, OpenAPI JSON/YAML, MCP 21-tool JSON/YAML, FAQ JSON, SEO keyword JSON, CSV bulk template, and Markdown guides.",
+      "keywords": [
+        "SOME PDF download",
+        "OpenAPI JSON YAML",
+        "MCP tools JSON",
+        "bulk post CSV template"
+      ]
+    }
+  ]
+}

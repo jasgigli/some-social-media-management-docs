@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>System Architecture — SOME Technical Documentation</title>
+  <meta name="description" content="Overview of SOME's multi-tenant Next.js 16 App Router architecture, 38 Prisma 7 database models, domain services, AI cost-guard, and MCP subsystem." />
+  <meta name="keywords" content="SOME architecture, multi-tenant SaaS, Prisma 7 schema, Next.js 16" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="K2X Tech" />
+  <link rel="canonical" href="https://k2xtech.github.io/some-social-media-management-docs/technical/architecture/" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="SOME Documentation RSS Feed" href="../../feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SOME Documentation" />
+  <meta property="og:title" content="System Architecture — SOME Technical Documentation" />
+  <meta property="og:description" content="Overview of SOME's multi-tenant Next.js 16 App Router architecture, 38 Prisma 7 database models, domain services, AI cost-guard, and MCP subsystem." />
+  <meta property="og:url" content="https://k2xtech.github.io/some-social-media-management-docs/technical/architecture/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="System Architecture — SOME Technical Documentation" />
+  <meta name="twitter:description" content="Overview of SOME's multi-tenant Next.js 16 App Router architecture, 38 Prisma 7 database models, domain services, AI cost-guard, and MCP subsystem." />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech","email":"hello@k2x.tech","address":{"@type":"PostalAddress","streetAddress":"Office 7B, 5th Floor, Mall of KPK, University Road","addressLocality":"Peshawar","postalCode":"25120","addressRegion":"Khyber Pakhtunkhwa","addressCountry":"PK"}},{"@type":"SoftwareApplication","name":"SOME — Social Orchestration & Marketing Engine","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://some.k2x.tech","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Docs Home","item":"https://k2xtech.github.io/some-social-media-management-docs/"},{"@type":"ListItem","position":2,"name":"System Architecture","item":"https://k2xtech.github.io/some-social-media-management-docs/technical/architecture/"}]},{"@type":"TechArticle","headline":"System Architecture — SOME Technical Documentation","description":"Overview of SOME's multi-tenant Next.js 16 App Router architecture, 38 Prisma 7 database models, domain services, AI cost-guard, and MCP subsystem.","dateModified":"2026-12-29","author":{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech"},"mainEntityOfPage":"https://k2xtech.github.io/some-social-media-management-docs/technical/architecture/"}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation">☰</button>
+      <a class="brand" href="../../index.html">
+        <span class="brand-badge">SOME</span>
+        <span>Docs</span>
+        <span class="brand-sub">Social Orchestration &amp; Marketing Engine</span>
+      </a>
+    </div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="docs-search" class="search-input" type="search" placeholder="Search docs, platforms, MCP, FAQ…" data-base="../../" autocomplete="off" />
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <a class="btn btn-primary" href="https://some.k2x.tech" target="_blank" rel="noopener">Launch SOME</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation Navigation">
+      <div class="nav-group">
+      <div class="nav-title">Getting Started</div>
+      <a class="nav-link" href="../../index.html">Documentation Home</a>
+      <a class="nav-link" href="../../what-is-some/index.html">What is SOME?</a>
+      <a class="nav-link" href="../../features/index.html">Features A–Z</a>
+      <a class="nav-link" href="../../one-pager/index.html">One-Pager Guideline</a>
+      <a class="nav-link" href="../../pricing/index.html">Pricing ($0/Seat)</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">8 Social Platforms</div>
+      <a class="nav-link" href="../../platforms/index.html">All Platforms Hub</a>
+      <a class="nav-link" href="../../platforms/facebook/index.html">Facebook Pages</a>
+      <a class="nav-link" href="../../platforms/instagram/index.html">Instagram Professional</a>
+      <a class="nav-link" href="../../platforms/linkedin/index.html">LinkedIn</a>
+      <a class="nav-link" href="../../platforms/threads/index.html">Threads</a>
+      <a class="nav-link" href="../../platforms/tiktok/index.html">TikTok</a>
+      <a class="nav-link" href="../../platforms/youtube/index.html">YouTube &amp; YouTube Shorts</a>
+      <a class="nav-link" href="../../platforms/bluesky/index.html">Bluesky</a>
+      <a class="nav-link" href="../../platforms/mastodon/index.html">Mastodon</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Tutorials &amp; Guides</div>
+      <a class="nav-link" href="../../tutorials/index.html">Tutorials Hub</a>
+      <a class="nav-link" href="../../tutorials/quickstart/index.html">5-Minute Quickstart</a>
+      <a class="nav-link" href="../../tutorials/connect-facebook-pages/index.html">Connect Facebook Pages</a>
+      <a class="nav-link" href="../../tutorials/bulk-excel-csv-scheduling/index.html">Bulk Excel/CSV Scheduling</a>
+      <a class="nav-link" href="../../tutorials/connect-claude-chatgpt-mcp/index.html">Connect Claude &amp; ChatGPT (MCP)</a>
+      <a class="nav-link" href="../../tutorials/client-approval-magic-links/index.html">Client Approval Magic Links</a>
+      <a class="nav-link" href="../../tutorials/linkedin-pdf-carousel-guide/index.html">LinkedIn PDF Carousels</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Technical &amp; Developers</div>
+      <a class="nav-link" href="../../technical/index.html">Technical Docs Hub</a>
+      <a class="nav-link active" href="../../technical/architecture/index.html">System Architecture</a>
+      <a class="nav-link" href="../../technical/rest-api/index.html">REST API &amp; Swagger</a>
+      <a class="nav-link" href="../../technical/mcp-server/index.html">MCP Server (21 Tools)</a>
+      <a class="nav-link" href="../../technical/security-privacy/index.html">Security, Privacy &amp; Encryption</a>
+      <a class="nav-link" href="../../technical/roles-rbac-workflows/index.html">Roles, RBAC &amp; Workflows</a>
+      <a class="nav-link" href="../../technical/deployment-guide/index.html">Deployment &amp; Operations</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Reference &amp; Downloads</div>
+      <a class="nav-link" href="../../alternatives/index.html">Competitor Alternatives</a>
+      <a class="nav-link" href="../../faq/index.html">Complete FAQ</a>
+      <a class="nav-link" href="../../glossary/index.html">Glossary A–Z</a>
+      <a class="nav-link" href="../../downloads/index.html">Downloads (PDF/JSON/YAML)</a>
+    </div>
+    </aside>
+    <main class="content">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Docs Home</a> <span>›</span> <span>Technical</span> <span>›</span> <span>System Architecture</span></nav>
+      
+<article>
+  <h1>System Architecture</h1>
+  <p class="lead">Multi-tenant Next.js 16 (App Router) + React 19 SaaS backed by MySQL 8.0+ / MariaDB via Prisma 7 (<code>@prisma/adapter-mariadb</code>).</p>
+  <div class="stats">
+    <div class="stat"><strong>150</strong><span>App Router Pages</span></div>
+    <div class="stat"><strong>249</strong><span>API Route Handlers</span></div>
+    <div class="stat"><strong>38</strong><span>Prisma Data Models</span></div>
+    <div class="stat"><strong>21</strong><span>MCP Server Tools</span></div>
+  </div>
+  <h2>Data Model Domains (38 Models)</h2>
+  <ul>
+    <li><strong>Identity &amp; Tenancy:</strong> <code>User</code>, <code>Account</code>, <code>Session</code>, <code>Workspace</code>, <code>WorkspaceMember</code>, <code>WorkspaceInvite</code>, <code>WorkspaceApiToken</code></li>
+    <li><strong>RBAC &amp; Governance:</strong> <code>Role</code>, <code>Permission</code>, <code>RolePermission</code>, <code>SystemConfig</code>, <code>ActivityLog</code>, <code>Notification</code></li>
+    <li><strong>Publishing &amp; Ideation:</strong> <code>SocialAccount</code>, <code>Collection</code>, <code>Post</code>, <code>PostIdea</code>, <code>Idea</code>, <code>IdeaTeamMember</code>, <code>IdeaChatMessage</code>, <code>Tag</code></li>
+    <li><strong>Analytics:</strong> <code>Analytics</code>, <code>PlatformAnalytics</code>, <code>PlatformAnalyticsHistory</code>, <code>AnalyticsSyncJob</code>, <code>PlatformAnalyticsEvent</code></li>
+    <li><strong>Advertising:</strong> <code>Campaign</code>, <code>AdSet</code>, <code>Creative</code>, <code>LeadForm</code>, <code>Ad</code>, <code>Lead</code></li>
+    <li><strong>Billing &amp; AI Metering:</strong> <code>SubscriptionPlan</code>, <code>WorkspaceSubscription</code>, <code>WorkspaceUsage</code>, <code>BillingInvoice</code>, <code>StripeWebhookEvent</code>, <code>AiUsageLog</code></li>
+  </ul>
+  <h2>Core Subsystems</h2>
+  <p>Domain services handle publishing, scheduling, analytics sync, Stripe billing, and notifications. Real-time updates flow through an in-memory event bus over SSE. AI calls (OpenAI, Stability AI, Canva) are routed through cost guards and metered in <code>AiUsageLog</code>.</p>
+</article>
+
+      <nav class="pager" aria-label="Page Navigation">
+        <div><a href="../../technical/index.html"><small>← Previous</small><strong>Technical Documentation Hub</strong></a></div>
+        <div class="next"><a href="../../technical/rest-api/index.html"><small>Next →</small><strong>REST API &amp; OpenAPI / Swagger Reference</strong></a></div>
+      </nav>
+      <footer class="site-footer">
+        <span>© 2026 <a href="https://k2x.tech" target="_blank" rel="noopener">K2X Tech</a> · SOME (Social Orchestration &amp; Marketing Engine)</span>
+        <span><a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">sitemap.xml</a> · <a href="../../downloads/index.html">PDFs &amp; Schemas</a> · <a href="mailto:hello@k2x.tech">hello@k2x.tech</a></span>
+      </footer>
+    </main>
+  </div>
+  <script src="../../assets/search.js" defer></script>
+</body>
+</html>

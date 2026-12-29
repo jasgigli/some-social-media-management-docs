@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Security, Encryption &amp; Privacy — SOME Documentation</title>
+  <meta name="description" content="How SOME protects workspace data and social OAuth tokens with AES-256 encryption, HMAC-SHA256 signatures, row-level tenant isolation, CSRF checks, and audit logs." />
+  <meta name="keywords" content="AES-256 social media security, OAuth token encryption, multi-tenant isolation, GDPR data deletion" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="K2X Tech" />
+  <link rel="canonical" href="https://k2xtech.github.io/some-social-media-management-docs/technical/security-privacy/" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="SOME Documentation RSS Feed" href="../../feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SOME Documentation" />
+  <meta property="og:title" content="Security, Encryption &amp; Privacy — SOME Documentation" />
+  <meta property="og:description" content="How SOME protects workspace data and social OAuth tokens with AES-256 encryption, HMAC-SHA256 signatures, row-level tenant isolation, CSRF checks, and audit logs." />
+  <meta property="og:url" content="https://k2xtech.github.io/some-social-media-management-docs/technical/security-privacy/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Security, Encryption &amp; Privacy — SOME Documentation" />
+  <meta name="twitter:description" content="How SOME protects workspace data and social OAuth tokens with AES-256 encryption, HMAC-SHA256 signatures, row-level tenant isolation, CSRF checks, and audit logs." />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech","email":"hello@k2x.tech","address":{"@type":"PostalAddress","streetAddress":"Office 7B, 5th Floor, Mall of KPK, University Road","addressLocality":"Peshawar","postalCode":"25120","addressRegion":"Khyber Pakhtunkhwa","addressCountry":"PK"}},{"@type":"SoftwareApplication","name":"SOME — Social Orchestration & Marketing Engine","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://some.k2x.tech","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Docs Home","item":"https://k2xtech.github.io/some-social-media-management-docs/"},{"@type":"ListItem","position":2,"name":"Security, Encryption & Privacy","item":"https://k2xtech.github.io/some-social-media-management-docs/technical/security-privacy/"}]},{"@type":"TechArticle","headline":"Security, Encryption & Privacy — SOME Documentation","description":"How SOME protects workspace data and social OAuth tokens with AES-256 encryption, HMAC-SHA256 signatures, row-level tenant isolation, CSRF checks, and audit logs.","dateModified":"2026-12-29","author":{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech"},"mainEntityOfPage":"https://k2xtech.github.io/some-social-media-management-docs/technical/security-privacy/"}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation">☰</button>
+      <a class="brand" href="../../index.html">
+        <span class="brand-badge">SOME</span>
+        <span>Docs</span>
+        <span class="brand-sub">Social Orchestration &amp; Marketing Engine</span>
+      </a>
+    </div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="docs-search" class="search-input" type="search" placeholder="Search docs, platforms, MCP, FAQ…" data-base="../../" autocomplete="off" />
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <a class="btn btn-primary" href="https://some.k2x.tech" target="_blank" rel="noopener">Launch SOME</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation Navigation">
+      <div class="nav-group">
+      <div class="nav-title">Getting Started</div>
+      <a class="nav-link" href="../../index.html">Documentation Home</a>
+      <a class="nav-link" href="../../what-is-some/index.html">What is SOME?</a>
+      <a class="nav-link" href="../../features/index.html">Features A–Z</a>
+      <a class="nav-link" href="../../one-pager/index.html">One-Pager Guideline</a>
+      <a class="nav-link" href="../../pricing/index.html">Pricing ($0/Seat)</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">8 Social Platforms</div>
+      <a class="nav-link" href="../../platforms/index.html">All Platforms Hub</a>
+      <a class="nav-link" href="../../platforms/facebook/index.html">Facebook Pages</a>
+      <a class="nav-link" href="../../platforms/instagram/index.html">Instagram Professional</a>
+      <a class="nav-link" href="../../platforms/linkedin/index.html">LinkedIn</a>
+      <a class="nav-link" href="../../platforms/threads/index.html">Threads</a>
+      <a class="nav-link" href="../../platforms/tiktok/index.html">TikTok</a>
+      <a class="nav-link" href="../../platforms/youtube/index.html">YouTube &amp; YouTube Shorts</a>
+      <a class="nav-link" href="../../platforms/bluesky/index.html">Bluesky</a>
+      <a class="nav-link" href="../../platforms/mastodon/index.html">Mastodon</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Tutorials &amp; Guides</div>
+      <a class="nav-link" href="../../tutorials/index.html">Tutorials Hub</a>
+      <a class="nav-link" href="../../tutorials/quickstart/index.html">5-Minute Quickstart</a>
+      <a class="nav-link" href="../../tutorials/connect-facebook-pages/index.html">Connect Facebook Pages</a>
+      <a class="nav-link" href="../../tutorials/bulk-excel-csv-scheduling/index.html">Bulk Excel/CSV Scheduling</a>
+      <a class="nav-link" href="../../tutorials/connect-claude-chatgpt-mcp/index.html">Connect Claude &amp; ChatGPT (MCP)</a>
+      <a class="nav-link" href="../../tutorials/client-approval-magic-links/index.html">Client Approval Magic Links</a>
+      <a class="nav-link" href="../../tutorials/linkedin-pdf-carousel-guide/index.html">LinkedIn PDF Carousels</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Technical &amp; Developers</div>
+      <a class="nav-link" href="../../technical/index.html">Technical Docs Hub</a>
+      <a class="nav-link" href="../../technical/architecture/index.html">System Architecture</a>
+      <a class="nav-link" href="../../technical/rest-api/index.html">REST API &amp; Swagger</a>
+      <a class="nav-link" href="../../technical/mcp-server/index.html">MCP Server (21 Tools)</a>
+      <a class="nav-link active" href="../../technical/security-privacy/index.html">Security, Privacy &amp; Encryption</a>
+      <a class="nav-link" href="../../technical/roles-rbac-workflows/index.html">Roles, RBAC &amp; Workflows</a>
+      <a class="nav-link" href="../../technical/deployment-guide/index.html">Deployment &amp; Operations</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Reference &amp; Downloads</div>
+      <a class="nav-link" href="../../alternatives/index.html">Competitor Alternatives</a>
+      <a class="nav-link" href="../../faq/index.html">Complete FAQ</a>
+      <a class="nav-link" href="../../glossary/index.html">Glossary A–Z</a>
+      <a class="nav-link" href="../../downloads/index.html">Downloads (PDF/JSON/YAML)</a>
+    </div>
+    </aside>
+    <main class="content">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Docs Home</a> <span>›</span> <span>Technical</span> <span>›</span> <span>Security, Encryption &amp; Privacy</span></nav>
+      
+<article>
+  <h1>Security, Encryption &amp; Privacy</h1>
+  <p class="lead">Defense-in-depth security across authentication, authorization, token encryption, transport headers, and audit logging.</p>
+  <ul>
+    <li><strong>AES-256 Token Encryption at Rest:</strong> All social OAuth tokens are encrypted before persistence and permanently deleted upon disconnect.</li>
+    <li><strong>HMAC-SHA256 Signed Links:</strong> Client Approval Magic Links (<code>/approve/[token]</code>), Magic Upload Dropzones (<code>/upload/[token]</code>), and Meta <code>appsecret_proof</code>.</li>
+    <li><strong>Strict Tenant Isolation:</strong> Every workspace query filters explicitly by <code>workspaceId</code>.</li>
+    <li><strong>CSRF &amp; Bot Protection:</strong> Exact-origin checks on mutations plus Google reCAPTCHA Enterprise verification.</li>
+    <li><strong>HTTP Headers:</strong> HSTS, <code>X-Content-Type-Options: nosniff</code>, <code>X-Frame-Options: SAMEORIGIN</code>, <code>Referrer-Policy</code>, and <code>Permissions-Policy</code>.</li>
+    <li><strong>Webhook &amp; Cron Security:</strong> Stripe raw-body signature verification + deduplication, and constant-time <code>CRON_SECRET</code> checks.</li>
+  </ul>
+  <p>Compliance: <a href="https://some.k2x.tech/privacy-policy" target="_blank" rel="noopener">Privacy Policy</a> · <a href="https://some.k2x.tech/terms-of-service" target="_blank" rel="noopener">Terms of Service</a> · <a href="https://some.k2x.tech/data-deletion-status" target="_blank" rel="noopener">Data Deletion Status</a></p>
+</article>
+
+      <nav class="pager" aria-label="Page Navigation">
+        <div><a href="../../technical/mcp-server/index.html"><small>← Previous</small><strong>MCP Server Reference (21 Tools &amp; OAuth 2.1)</strong></a></div>
+        <div class="next"><a href="../../technical/roles-rbac-workflows/index.html"><small>Next →</small><strong>Roles, RBAC Matrix &amp; Background Workflows</strong></a></div>
+      </nav>
+      <footer class="site-footer">
+        <span>© 2026 <a href="https://k2x.tech" target="_blank" rel="noopener">K2X Tech</a> · SOME (Social Orchestration &amp; Marketing Engine)</span>
+        <span><a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">sitemap.xml</a> · <a href="../../downloads/index.html">PDFs &amp; Schemas</a> · <a href="mailto:hello@k2x.tech">hello@k2x.tech</a></span>
+      </footer>
+    </main>
+  </div>
+  <script src="../../assets/search.js" defer></script>
+</body>
+</html>

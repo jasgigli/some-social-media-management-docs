@@ -1,0 +1,245 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 5836 >>
+stream
+0.059 0.463 0.431 rg
+0 749.89 595.28 92 re f
+0.043 0.231 0.212 rg
+0 745.89 595.28 4 re f
+1 1 1 rg
+BT /F2 20 Tf 48 799.89 Td (SOME - Technical & MCP Server Guide) Tj ET
+BT /F1 10.5 Tf 48 777.89 Td (Architecture, REST API, Security, RBAC & 21-Tool MCP Catalog) Tj ET
+BT /F1 8.5 Tf 48 761.89 Td (SOME by K2X Tech  |  https://some.k2x.tech  |  hello@k2x.tech  |  Updated: 2026-12-29) Tj ET
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 711.89 Td (1. System Architecture) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 706.89 m 547.28 706.89 l S
+0.059 0.125 0.114 rg
+BT /F1 9.8 Tf 48 691.89 Td (SOME is a multi-tenant Next.js 16 \(App Router\) + React 19 SaaS application written in strict) Tj ET
+BT /F1 9.8 Tf 48 678.39 Td (TypeScript, backed by MySQL 8.0+ / MariaDB via Prisma ORM 7 \(@prisma/adapter-mariadb\). It) Tj ET
+BT /F1 9.8 Tf 48 664.89 Td (includes 150 App Router pages, 249 API route handlers, and 38 Prisma models isolated by) Tj ET
+BT /F1 9.8 Tf 48 651.39 Td (workspaceId.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 624.89 Td (2. Security & Encryption) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 619.89 m 547.28 619.89 l S
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 604.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 604.89 Td (AES-256 encryption at rest for all social OAuth access/refresh tokens; erased) Tj ET
+BT /F1 9.6 Tf 64 591.89 Td (permanently upon disconnect.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 576.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 576.89 Td (HMAC-SHA256 signatures for Client Approval Magic Links, Magic Upload Dropzones, and) Tj ET
+BT /F1 9.6 Tf 64 563.89 Td (Meta appsecret_proof.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 548.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 548.89 Td (5-tier RBAC \(SUPER_ADMIN, ADMIN, OWNER, MANAGER, CREATOR\) with 16 granular permissions.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 533.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 533.89 Td (Tiered rate limits \(auth 12/min, upload 25/min, ai 30/min, api 120/min\), CSRF) Tj ET
+BT /F1 9.6 Tf 64 520.89 Td (exact-origin checks, and reCAPTCHA Enterprise.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 497.89 Td (3. Built-In MCP Server \(/api/mcp\)) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 492.89 m 547.28 492.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 477.89 Td (Endpoint: https://some.k2x.tech/api/mcp) Tj ET
+BT /F2 9.5 Tf 48 461.89 Td (Transport: Streamable HTTP \(JSON-RPC 2.0\)) Tj ET
+BT /F2 9.5 Tf 48 445.89 Td (Rate Limit: 120 requests/minute per API token) Tj ET
+BT /F1 9.8 Tf 48 429.89 Td (Supports OAuth 2.1 + PKCE \(S256\) + RFC 7591 Dynamic Client Registration for Claude.ai Web &) Tj ET
+BT /F1 9.8 Tf 48 416.39 Td (ChatGPT Web, plus Workspace API Bearer tokens for Cursor, Claude Desktop, Google) Tj ET
+BT /F1 9.8 Tf 48 402.89 Td (Antigravity, and n8n.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 376.39 Td (4. Safety Guardrails) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 371.39 m 547.28 371.39 l S
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 356.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 356.39 Td (READ_ONLY: Read-only access to workspace overview, connected accounts, posts, ideas,) Tj ET
+BT /F1 9.6 Tf 64 343.39 Td (media library, inbox comments, and analytics.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 328.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 328.39 Td (DRAFT_AND_REVIEW \(default\): Includes READ_ONLY plus creating drafts, ideas, media) Tj ET
+BT /F1 9.6 Tf 64 315.39 Td (uploads, and Client Approval Magic Links.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 300.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 300.39 Td (FULL_AUTONOMOUS: Includes DRAFT_AND_REVIEW plus scheduling, direct publishing, inbox) Tj ET
+BT /F1 9.6 Tf 64 287.39 Td (replies, and failed-channel retries.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 264.39 Td (5. All 21 MCP Tools) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 259.39 m 547.28 259.39 l S
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 244.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 244.39 Td (get_workspace_overview [workspace, read]: Get active Space summary, connected networks,) Tj ET
+BT /F1 9.6 Tf 64 231.39 Td (scheduled count, and KPI overview.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 216.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 216.39 Td (list_connected_accounts [workspace, read]: List all connected social media accounts and) Tj ET
+BT /F1 9.6 Tf 64 203.39 Td (their connection health.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 188.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 188.39 Td (create_post [publishing, write]: Create a draft, scheduled, or live multi-channel post) Tj ET
+BT /F1 9.6 Tf 64 175.39 Td (with per-platform native overrides.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 160.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 160.39 Td (list_posts [publishing, read]: List posts filtered by status, platform, collection, or) Tj ET
+BT /F1 9.6 Tf 64 147.39 Td (date range.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 132.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 132.39 Td (get_post_details [publishing, read]: Inspect a specific post, channel results, media,) Tj ET
+BT /F1 9.6 Tf 64 119.38999999999999 Td (and publish errors.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 104.38999999999999 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 104.38999999999999 Td (update_or_reschedule_post [publishing, write]: Edit copy, media, or reschedule an) Tj ET
+BT /F1 9.6 Tf 64 91.38999999999999 Td (existing draft/scheduled post.) Tj ET
+0.835 0.886 0.871 RG 0.5 w
+48 46 m 547.28 46 l S
+0.294 0.380 0.365 rg
+BT /F1 8 Tf 48 34 Td (SOME - Social Orchestration & Marketing Engine  |  K2X Tech  |  https://some.k2x.tech) Tj ET
+BT /F1 8 Tf 495.28 34 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 4489 >>
+stream
+0.059 0.463 0.431 rg
+0 799.89 595.28 42 re f
+0.043 0.231 0.212 rg
+0 795.89 595.28 4 re f
+1 1 1 rg
+BT /F2 11 Tf 48 814.89 Td (SOME - Technical & MCP Server Guide) Tj ET
+BT /F1 8.5 Tf 445.28 814.89 Td (some.k2x.tech) Tj ET
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 769.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 769.89 Td (retry_failed_channels [publishing, write]: Surgically retry only failed channels on a) Tj ET
+BT /F1 9.6 Tf 64 756.89 Td (partially published post without duplicating live ones.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 741.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 741.89 Td (bulk_schedule_posts [publishing, write]: Create and schedule multiple posts in a single) Tj ET
+BT /F1 9.6 Tf 64 728.89 Td (batch with optional staggering.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 713.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 713.89 Td (request_media_upload_url [media, write]: Generate an AWS SigV4 presigned S3 PUT URL for) Tj ET
+BT /F1 9.6 Tf 64 700.89 Td (fast zero-token media uploads.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 685.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 685.89 Td (create_media_upload_link [media, write]: Generate a signed no-login Magic Media Upload) Tj ET
+BT /F1 9.6 Tf 64 672.89 Td (Dropzone link \(/upload/[token]\) up to 200 MB.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 657.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 657.89 Td (list_workspace_media [media, read]: Search and browse images, videos, and PDFs stored) Tj ET
+BT /F1 9.6 Tf 64 644.89 Td (in the workspace Media Studio.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 629.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 629.89 Td (upload_media [media, write]: Upload media directly into the workspace S3 Media Studio.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 614.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 614.89 Td (create_content_idea [ideas-and-approval, write]: Add a new content idea to the 4-stage) Tj ET
+BT /F1 9.6 Tf 64 601.89 Td (Kanban board.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 586.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 586.89 Td (list_content_ideas [ideas-and-approval, read]: List Kanban content ideas filtered by) Tj ET
+BT /F1 9.6 Tf 64 573.89 Td (stage or tag.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 558.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 558.89 Td (update_idea_status [ideas-and-approval, write]: Move an idea across Drafts, In Review,) Tj ET
+BT /F1 9.6 Tf 64 545.89 Td (Needs Work, Ready to Post, or Discard Queue.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 530.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 530.89 Td (generate_client_approval_link [ideas-and-approval, write]: Create an HMAC-SHA256 signed) Tj ET
+BT /F1 9.6 Tf 64 517.89 Td (no-login Client Approval Magic Link \(/approve/[token]\).) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 502.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 502.89 Td (list_inbox_comments [inbox-and-analytics, read]: Read Unified Inbox comments across 7) Tj ET
+BT /F1 9.6 Tf 64 489.89 Td (supported social networks.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 474.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 474.89 Td (reply_to_inbox_comment [inbox-and-analytics, write]: Send a native reply to a comment) Tj ET
+BT /F1 9.6 Tf 64 461.89 Td (directly through the Unified Inbox.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 446.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 446.89 Td (get_analytics_summary [inbox-and-analytics, read]: Retrieve cross-platform follower) Tj ET
+BT /F1 9.6 Tf 64 433.89 Td (growth, reach, engagement, and top post metrics.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 418.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 418.89 Td (get_best_posting_slots [inbox-and-analytics, read]: Compute optimal posting time slots) Tj ET
+BT /F1 9.6 Tf 64 405.89 Td (based on historical engagement.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 390.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 390.89 Td (adapt_content_for_platforms [inbox-and-analytics, read]: Adapt one master copy into) Tj ET
+BT /F1 9.6 Tf 64 377.89 Td (native-ready variants for all 8 social networks.) Tj ET
+0.835 0.886 0.871 RG 0.5 w
+48 46 m 547.28 46 l S
+0.294 0.380 0.365 rg
+BT /F1 8 Tf 48 34 Td (SOME - Social Orchestration & Marketing Engine  |  K2X Tech  |  https://some.k2x.tech) Tj ET
+BT /F1 8 Tf 495.28 34 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000006105 00000 n 
+0000006247 00000 n 
+0000010788 00000 n 
+0000010930 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+10979
+%%EOF

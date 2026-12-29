@@ -1,0 +1,68 @@
+{
+  "server": {
+    "name": "SOME MCP Server",
+    "endpoint": "https://some.k2x.tech/api/mcp",
+    "transport": "Streamable HTTP (JSON-RPC 2.0)",
+    "protocol": "Model Context Protocol (MCP)",
+    "authentication": [
+      "OAuth 2.1 + PKCE (S256) + Dynamic Client Registration (RFC 7591)",
+      "Workspace API Token (Authorization: Bearer <token> or x-api-key header)"
+    ],
+    "oauthEndpoints": {
+      "authorize": "https://some.k2x.tech/api/mcp/oauth/authorize",
+      "token": "https://some.k2x.tech/api/mcp/oauth/token",
+      "register": "https://some.k2x.tech/api/mcp/oauth/register",
+      "revoke": "https://some.k2x.tech/api/mcp/oauth/revoke"
+    },
+    "rateLimit": "120 requests/minute per API token",
+    "auditLog": "Every invocation recorded in ActivityLog (source: mcp)"
+  },
+  "safetyModes": [
+    {
+      "mode": "READ_ONLY",
+      "description": "Read-only access to workspace overview, connected accounts, posts, ideas, media library, inbox comments, and analytics.",
+      "recommendedFor": "Reporting bots and executive dashboards"
+    },
+    {
+      "mode": "DRAFT_AND_REVIEW",
+      "default": true,
+      "description": "Includes READ_ONLY plus creating drafts, ideas, media uploads, and Client Approval Magic Links.",
+      "recommendedFor": "Teams reviewing AI-generated content before publishing"
+    },
+    {
+      "mode": "FULL_AUTONOMOUS",
+      "description": "Includes DRAFT_AND_REVIEW plus scheduling, direct publishing, inbox replies, and failed-channel retries.",
+      "recommendedFor": "Trusted automated agent workflows"
+    }
+  ],
+  "tools": [
+    { "name": "get_workspace_overview", "group": "workspace", "access": "read", "description": "Get active Space summary, connected networks, scheduled count, and KPI overview." },
+    { "name": "list_connected_accounts", "group": "workspace", "access": "read", "description": "List all connected social media accounts and their connection health." },
+    { "name": "create_post", "group": "publishing", "access": "write", "description": "Create a draft, scheduled, or live multi-channel post with per-platform native overrides." },
+    { "name": "list_posts", "group": "publishing", "access": "read", "description": "List posts filtered by status, platform, collection, or date range." },
+    { "name": "get_post_details", "group": "publishing", "access": "read", "description": "Inspect a specific post, channel results, media, and publish errors." },
+    { "name": "update_or_reschedule_post", "group": "publishing", "access": "write", "description": "Edit copy, media, or reschedule an existing draft/scheduled post." },
+    { "name": "retry_failed_channels", "group": "publishing", "access": "write", "description": "Surgically retry only failed channels on a partially published post without duplicating live ones." },
+    { "name": "bulk_schedule_posts", "group": "publishing", "access": "write", "description": "Create and schedule multiple posts in a single batch with optional staggering." },
+    { "name": "request_media_upload_url", "group": "media", "access": "write", "description": "Generate an AWS SigV4 presigned S3 PUT URL for fast zero-token media uploads." },
+    { "name": "create_media_upload_link", "group": "media", "access": "write", "description": "Generate a signed no-login Magic Media Upload Dropzone link (/upload/[token]) up to 200 MB." },
+    { "name": "list_workspace_media", "group": "media", "access": "read", "description": "Search and browse images, videos, and PDFs stored in the workspace Media Studio." },
+    { "name": "upload_media", "group": "media", "access": "write", "description": "Upload media directly into the workspace S3 Media Studio." },
+    { "name": "create_content_idea", "group": "ideas-and-approval", "access": "write", "description": "Add a new content idea to the 4-stage Kanban board." },
+    { "name": "list_content_ideas", "group": "ideas-and-approval", "access": "read", "description": "List Kanban content ideas filtered by stage or tag." },
+    { "name": "update_idea_status", "group": "ideas-and-approval", "access": "write", "description": "Move an idea across Drafts, In Review, Needs Work, Ready to Post, or Discard Queue." },
+    { "name": "generate_client_approval_link", "group": "ideas-and-approval", "access": "write", "description": "Create an HMAC-SHA256 signed no-login Client Approval Magic Link (/approve/[token])." },
+    { "name": "list_inbox_comments", "group": "inbox-and-analytics", "access": "read", "description": "Read Unified Inbox comments across 7 supported social networks." },
+    { "name": "reply_to_inbox_comment", "group": "inbox-and-analytics", "access": "write", "description": "Send a native reply to a comment directly through the Unified Inbox." },
+    { "name": "get_analytics_summary", "group": "inbox-and-analytics", "access": "read", "description": "Retrieve cross-platform follower growth, reach, engagement, and top post metrics." },
+    { "name": "get_best_posting_slots", "group": "inbox-and-analytics", "access": "read", "description": "Compute optimal posting time slots based on historical engagement." },
+    { "name": "adapt_content_for_platforms", "group": "inbox-and-analytics", "access": "read", "description": "Adapt one master copy into native-ready variants for all 8 social networks." }
+  ],
+  "playbooks": [
+    "plan-weekly-campaign",
+    "repurpose-content-to-8-networks",
+    "recover-failed-posts",
+    "triage-unified-inbox"
+  ],
+  "resourceCount": 6
+}

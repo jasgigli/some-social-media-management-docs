@@ -1,0 +1,137 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+4 0 obj
+<< /Length 5613 >>
+stream
+0.059 0.463 0.431 rg
+0 749.89 595.28 92 re f
+0.043 0.231 0.212 rg
+0 745.89 595.28 4 re f
+1 1 1 rg
+BT /F2 20 Tf 48 799.89 Td (SOME - Complete User Guide) Tj ET
+BT /F1 10.5 Tf 48 777.89 Td (Non-Technical Overview, Features A-Z & Step-by-Step Tutorials) Tj ET
+BT /F1 8.5 Tf 48 761.89 Td (SOME by K2X Tech  |  https://some.k2x.tech  |  hello@k2x.tech  |  Updated: 2026-12-29) Tj ET
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 711.89 Td (1. Getting Started in 5 Minutes) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 706.89 m 547.28 706.89 l S
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 691.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 691.89 Td (Step 1: Sign up free at https://some.k2x.tech \(no credit card required\).) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 676.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 676.89 Td (Step 2: Create your first Space \(brand, creator profile, or client\) and set your) Tj ET
+BT /F1 9.6 Tf 64 663.89 Td (timezone.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 648.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 648.89 Td (Step 3: Go to Integrations -> Social Accounts and connect any of the 8 supported) Tj ET
+BT /F1 9.6 Tf 64 635.89 Td (networks.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 620.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 620.89 Td (Step 4: Open Create Post, write your master caption, attach media, and review the) Tj ET
+BT /F1 9.6 Tf 64 607.89 Td (Native Ready checklist.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 592.89 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 592.89 Td (Step 5: Publish immediately, schedule for a future slot, or send to Kanban approvals.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 569.89 Td (2. Bulk Post Studio \(.xlsx & .csv\)) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 564.89 m 547.28 564.89 l S
+0.059 0.125 0.114 rg
+BT /F1 9.8 Tf 48 549.89 Td (Prepare columns: content, platforms, scheduled_at \(ISO UTC\), media_url, first_comment, and) Tj ET
+BT /F1 9.8 Tf 48 536.39 Td (utm_campaign. Drag-and-drop into Bulk Post Studio to inspect 2-column visual previews, fix) Tj ET
+BT /F1 9.8 Tf 48 522.89 Td (pre-flight warnings, and click Publish All Now, Stagger Schedule \(e.g. every 3 hours\), or) Tj ET
+BT /F1 9.8 Tf 48 509.39 Td (save as Drafts.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 482.89 Td (3. Unified Engagement Inbox \(7 Networks\)) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 477.89 m 547.28 477.89 l S
+0.059 0.125 0.114 rg
+BT /F1 9.8 Tf 48 462.89 Td (Read and reply natively to comments across Facebook Pages, Instagram Professional, LinkedIn,) Tj ET
+BT /F1 9.8 Tf 48 449.39 Td (Meta Threads, YouTube, Bluesky, and Mastodon from one split-pane inbox with per-network) Tj ET
+BT /F1 9.8 Tf 48 435.89 Td (filters and inline reply history.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 409.39 Td (4. Media Studio & PDF-to-Carousel) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 404.39 m 547.28 404.39 l S
+0.059 0.125 0.114 rg
+BT /F1 9.8 Tf 48 389.39 Td (Organize assets with folders, favorites, trash, and lightbox preview. Upload any PDF deck) Tj ET
+BT /F1 9.8 Tf 48 375.89 Td (once: LinkedIn receives a native PDF Document Carousel while Instagram and Facebook) Tj ET
+BT /F1 9.8 Tf 48 362.39 Td (automatically receive rendered multi-image carousel slides.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 335.89 Td (5. Agency Kanban & Client Approval Magic Links) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 330.89 m 547.28 330.89 l S
+0.059 0.125 0.114 rg
+BT /F1 9.8 Tf 48 315.89 Td (Move ideas across Drafts -> In Review -> Needs Work -> Ready to Post. Generate expiring) Tj ET
+BT /F1 9.8 Tf 48 302.39 Td (HMAC-SHA256 Client Approval Magic Links \(/approve/[token]\) so clients can review, comment,) Tj ET
+BT /F1 9.8 Tf 48 288.89 Td (approve, or request changes with zero login or paid seats.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 262.39 Td (6. Free Public Tools) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 257.39 m 547.28 257.39 l S
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 242.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 242.39 Td (AI Social Caption & Hashtag Generator: Generate native captions and hashtags for all 8) Tj ET
+BT /F1 9.6 Tf 64 229.39 Td (networks \(2 free tries/IP/24h, no signup\).) Tj ET
+BT /F1 9.6 Tf 64 216.39 Td (\(https://some.k2x.tech/tools/ai-caption-generator\)) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 201.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 201.39 Td (LinkedIn PDF Carousel Previewer: Browser-side PDF slide renderer inside a realistic) Tj ET
+BT /F1 9.6 Tf 64 188.39 Td (LinkedIn feed frame. \(https://some.k2x.tech/tools/linkedin-pdf-carousel-previewer\)) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 173.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 173.39 Td (8-Network Social Pre-Flight Checker & UTM Builder: Live character limits, media checks,) Tj ET
+BT /F1 9.6 Tf 64 160.39 Td (1-click Auto-Trim, and UTM campaign URL builder.) Tj ET
+BT /F1 9.6 Tf 64 147.39 Td (\(https://some.k2x.tech/tools/social-post-preflight-utm-builder\)) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 9.8 Tf 52 132.39 Td (-) Tj ET
+0.059 0.125 0.114 rg
+BT /F1 9.6 Tf 64 132.39 Td (Per-Seat vs. Flat Space Savings Calculator: Compare per-seat schedulers against SOME's) Tj ET
+BT /F1 9.6 Tf 64 119.38999999999999 Td (flat $0/seat Space plans. \(https://some.k2x.tech/tools/savings-calculator\)) Tj ET
+0.835 0.886 0.871 RG 0.5 w
+48 46 m 547.28 46 l S
+0.294 0.380 0.365 rg
+BT /F1 8 Tf 48 34 Td (SOME - Social Orchestration & Marketing Engine  |  K2X Tech  |  https://some.k2x.tech) Tj ET
+BT /F1 8 Tf 495.28 34 Td (Page 1 of 1) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000211 00000 n 
+0000005876 00000 n 
+0000006018 00000 n 
+trailer
+<< /Size 7 /Root 6 0 R >>
+startxref
+6067
+%%EOF

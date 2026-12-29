@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MCP Server Reference (21 Tools &amp; OAuth 2.1) — SOME</title>
+  <meta name="description" content="Complete reference for SOME's built-in Streamable HTTP JSON-RPC 2.0 MCP Server at /api/mcp with OAuth 2.1 + PKCE, Safety Modes, and all 21 tools." />
+  <meta name="keywords" content="MCP server, Model Context Protocol, 21 MCP tools, OAuth 2.1 PKCE, Claude MCP, ChatGPT MCP" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="K2X Tech" />
+  <link rel="canonical" href="https://k2xtech.github.io/some-social-media-management-docs/technical/mcp-server/" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="SOME Documentation RSS Feed" href="../../feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SOME Documentation" />
+  <meta property="og:title" content="MCP Server Reference (21 Tools &amp; OAuth 2.1) — SOME" />
+  <meta property="og:description" content="Complete reference for SOME's built-in Streamable HTTP JSON-RPC 2.0 MCP Server at /api/mcp with OAuth 2.1 + PKCE, Safety Modes, and all 21 tools." />
+  <meta property="og:url" content="https://k2xtech.github.io/some-social-media-management-docs/technical/mcp-server/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="MCP Server Reference (21 Tools &amp; OAuth 2.1) — SOME" />
+  <meta name="twitter:description" content="Complete reference for SOME's built-in Streamable HTTP JSON-RPC 2.0 MCP Server at /api/mcp with OAuth 2.1 + PKCE, Safety Modes, and all 21 tools." />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech","email":"hello@k2x.tech","address":{"@type":"PostalAddress","streetAddress":"Office 7B, 5th Floor, Mall of KPK, University Road","addressLocality":"Peshawar","postalCode":"25120","addressRegion":"Khyber Pakhtunkhwa","addressCountry":"PK"}},{"@type":"SoftwareApplication","name":"SOME — Social Orchestration & Marketing Engine","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://some.k2x.tech","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Docs Home","item":"https://k2xtech.github.io/some-social-media-management-docs/"},{"@type":"ListItem","position":2,"name":"MCP Server Reference (21 Tools & OAuth 2.1)","item":"https://k2xtech.github.io/some-social-media-management-docs/technical/mcp-server/"}]},{"@type":"TechArticle","headline":"MCP Server Reference (21 Tools & OAuth 2.1) — SOME","description":"Complete reference for SOME's built-in Streamable HTTP JSON-RPC 2.0 MCP Server at /api/mcp with OAuth 2.1 + PKCE, Safety Modes, and all 21 tools.","dateModified":"2026-12-29","author":{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech"},"mainEntityOfPage":"https://k2xtech.github.io/some-social-media-management-docs/technical/mcp-server/"}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation">☰</button>
+      <a class="brand" href="../../index.html">
+        <span class="brand-badge">SOME</span>
+        <span>Docs</span>
+        <span class="brand-sub">Social Orchestration &amp; Marketing Engine</span>
+      </a>
+    </div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="docs-search" class="search-input" type="search" placeholder="Search docs, platforms, MCP, FAQ…" data-base="../../" autocomplete="off" />
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <a class="btn btn-primary" href="https://some.k2x.tech" target="_blank" rel="noopener">Launch SOME</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation Navigation">
+      <div class="nav-group">
+      <div class="nav-title">Getting Started</div>
+      <a class="nav-link" href="../../index.html">Documentation Home</a>
+      <a class="nav-link" href="../../what-is-some/index.html">What is SOME?</a>
+      <a class="nav-link" href="../../features/index.html">Features A–Z</a>
+      <a class="nav-link" href="../../one-pager/index.html">One-Pager Guideline</a>
+      <a class="nav-link" href="../../pricing/index.html">Pricing ($0/Seat)</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">8 Social Platforms</div>
+      <a class="nav-link" href="../../platforms/index.html">All Platforms Hub</a>
+      <a class="nav-link" href="../../platforms/facebook/index.html">Facebook Pages</a>
+      <a class="nav-link" href="../../platforms/instagram/index.html">Instagram Professional</a>
+      <a class="nav-link" href="../../platforms/linkedin/index.html">LinkedIn</a>
+      <a class="nav-link" href="../../platforms/threads/index.html">Threads</a>
+      <a class="nav-link" href="../../platforms/tiktok/index.html">TikTok</a>
+      <a class="nav-link" href="../../platforms/youtube/index.html">YouTube &amp; YouTube Shorts</a>
+      <a class="nav-link" href="../../platforms/bluesky/index.html">Bluesky</a>
+      <a class="nav-link" href="../../platforms/mastodon/index.html">Mastodon</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Tutorials &amp; Guides</div>
+      <a class="nav-link" href="../../tutorials/index.html">Tutorials Hub</a>
+      <a class="nav-link" href="../../tutorials/quickstart/index.html">5-Minute Quickstart</a>
+      <a class="nav-link" href="../../tutorials/connect-facebook-pages/index.html">Connect Facebook Pages</a>
+      <a class="nav-link" href="../../tutorials/bulk-excel-csv-scheduling/index.html">Bulk Excel/CSV Scheduling</a>
+      <a class="nav-link" href="../../tutorials/connect-claude-chatgpt-mcp/index.html">Connect Claude &amp; ChatGPT (MCP)</a>
+      <a class="nav-link" href="../../tutorials/client-approval-magic-links/index.html">Client Approval Magic Links</a>
+      <a class="nav-link" href="../../tutorials/linkedin-pdf-carousel-guide/index.html">LinkedIn PDF Carousels</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Technical &amp; Developers</div>
+      <a class="nav-link" href="../../technical/index.html">Technical Docs Hub</a>
+      <a class="nav-link" href="../../technical/architecture/index.html">System Architecture</a>
+      <a class="nav-link" href="../../technical/rest-api/index.html">REST API &amp; Swagger</a>
+      <a class="nav-link active" href="../../technical/mcp-server/index.html">MCP Server (21 Tools)</a>
+      <a class="nav-link" href="../../technical/security-privacy/index.html">Security, Privacy &amp; Encryption</a>
+      <a class="nav-link" href="../../technical/roles-rbac-workflows/index.html">Roles, RBAC &amp; Workflows</a>
+      <a class="nav-link" href="../../technical/deployment-guide/index.html">Deployment &amp; Operations</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Reference &amp; Downloads</div>
+      <a class="nav-link" href="../../alternatives/index.html">Competitor Alternatives</a>
+      <a class="nav-link" href="../../faq/index.html">Complete FAQ</a>
+      <a class="nav-link" href="../../glossary/index.html">Glossary A–Z</a>
+      <a class="nav-link" href="../../downloads/index.html">Downloads (PDF/JSON/YAML)</a>
+    </div>
+    </aside>
+    <main class="content">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Docs Home</a> <span>›</span> <span>Technical</span> <span>›</span> <span>MCP Server Reference (21 Tools &amp; OAuth 2.1)</span></nav>
+      
+<article>
+  <h1>MCP Server Reference (21 Tools)</h1>
+  <p class="lead">Endpoint: <code>https://some.k2x.tech/api/mcp</code> · Transport: <strong>Streamable HTTP (JSON-RPC 2.0)</strong> · Limit: <strong>120 requests/minute per API token</strong></p>
+  <div class="meta-row">
+    <a class="pill" href="../../schemas/mcp-tools.json">mcp-tools.json</a>
+    <a class="pill" href="../../schemas/mcp-tools.yaml">mcp-tools.yaml</a>
+    <a class="pill" href="../../tutorials/connect-claude-chatgpt-mcp/index.html">Setup Tutorial</a>
+  </div>
+  <h2>Safety Guardrails</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Mode</th><th>Description</th><th>Recommended For</th></tr></thead>
+      <tbody>
+        <tr><td><code>READ_ONLY</code></td><td>Read-only access to workspace overview, connected accounts, posts, ideas, media library, inbox comments, and analytics.</td><td>Reporting bots and executive dashboards</td></tr>
+<tr><td><code>DRAFT_AND_REVIEW</code> (default)</td><td>Includes READ_ONLY plus creating drafts, ideas, media uploads, and Client Approval Magic Links.</td><td>Teams reviewing AI-generated content before publishing</td></tr>
+<tr><td><code>FULL_AUTONOMOUS</code></td><td>Includes DRAFT_AND_REVIEW plus scheduling, direct publishing, inbox replies, and failed-channel retries.</td><td>Trusted automated agent workflows</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>All 21 Tools</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Tool Name</th><th>Group</th><th>Access</th><th>Description</th></tr></thead>
+      <tbody>
+        <tr><td><code>get_workspace_overview</code></td><td>workspace</td><td>read</td><td>Get active Space summary, connected networks, scheduled count, and KPI overview.</td></tr>
+<tr><td><code>list_connected_accounts</code></td><td>workspace</td><td>read</td><td>List all connected social media accounts and their connection health.</td></tr>
+<tr><td><code>create_post</code></td><td>publishing</td><td>write</td><td>Create a draft, scheduled, or live multi-channel post with per-platform native overrides.</td></tr>
+<tr><td><code>list_posts</code></td><td>publishing</td><td>read</td><td>List posts filtered by status, platform, collection, or date range.</td></tr>
+<tr><td><code>get_post_details</code></td><td>publishing</td><td>read</td><td>Inspect a specific post, channel results, media, and publish errors.</td></tr>
+<tr><td><code>update_or_reschedule_post</code></td><td>publishing</td><td>write</td><td>Edit copy, media, or reschedule an existing draft/scheduled post.</td></tr>
+<tr><td><code>retry_failed_channels</code></td><td>publishing</td><td>write</td><td>Surgically retry only failed channels on a partially published post without duplicating live ones.</td></tr>
+<tr><td><code>bulk_schedule_posts</code></td><td>publishing</td><td>write</td><td>Create and schedule multiple posts in a single batch with optional staggering.</td></tr>
+<tr><td><code>request_media_upload_url</code></td><td>media</td><td>write</td><td>Generate an AWS SigV4 presigned S3 PUT URL for fast zero-token media uploads.</td></tr>
+<tr><td><code>create_media_upload_link</code></td><td>media</td><td>write</td><td>Generate a signed no-login Magic Media Upload Dropzone link (/upload/[token]) up to 200 MB.</td></tr>
+<tr><td><code>list_workspace_media</code></td><td>media</td><td>read</td><td>Search and browse images, videos, and PDFs stored in the workspace Media Studio.</td></tr>
+<tr><td><code>upload_media</code></td><td>media</td><td>write</td><td>Upload media directly into the workspace S3 Media Studio.</td></tr>
+<tr><td><code>create_content_idea</code></td><td>ideas-and-approval</td><td>write</td><td>Add a new content idea to the 4-stage Kanban board.</td></tr>
+<tr><td><code>list_content_ideas</code></td><td>ideas-and-approval</td><td>read</td><td>List Kanban content ideas filtered by stage or tag.</td></tr>
+<tr><td><code>update_idea_status</code></td><td>ideas-and-approval</td><td>write</td><td>Move an idea across Drafts, In Review, Needs Work, Ready to Post, or Discard Queue.</td></tr>
+<tr><td><code>generate_client_approval_link</code></td><td>ideas-and-approval</td><td>write</td><td>Create an HMAC-SHA256 signed no-login Client Approval Magic Link (/approve/[token]).</td></tr>
+<tr><td><code>list_inbox_comments</code></td><td>inbox-and-analytics</td><td>read</td><td>Read Unified Inbox comments across 7 supported social networks.</td></tr>
+<tr><td><code>reply_to_inbox_comment</code></td><td>inbox-and-analytics</td><td>write</td><td>Send a native reply to a comment directly through the Unified Inbox.</td></tr>
+<tr><td><code>get_analytics_summary</code></td><td>inbox-and-analytics</td><td>read</td><td>Retrieve cross-platform follower growth, reach, engagement, and top post metrics.</td></tr>
+<tr><td><code>get_best_posting_slots</code></td><td>inbox-and-analytics</td><td>read</td><td>Compute optimal posting time slots based on historical engagement.</td></tr>
+<tr><td><code>adapt_content_for_platforms</code></td><td>inbox-and-analytics</td><td>read</td><td>Adapt one master copy into native-ready variants for all 8 social networks.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Built-In Playbooks (4)</h2>
+  <p><code>plan-weekly-campaign</code> · <code>repurpose-content-to-8-networks</code> · <code>recover-failed-posts</code> · <code>triage-unified-inbox</code></p>
+</article>
+
+      <nav class="pager" aria-label="Page Navigation">
+        <div><a href="../../technical/rest-api/index.html"><small>← Previous</small><strong>REST API &amp; OpenAPI / Swagger Reference</strong></a></div>
+        <div class="next"><a href="../../technical/security-privacy/index.html"><small>Next →</small><strong>Security, Encryption &amp; Privacy</strong></a></div>
+      </nav>
+      <footer class="site-footer">
+        <span>© 2026 <a href="https://k2x.tech" target="_blank" rel="noopener">K2X Tech</a> · SOME (Social Orchestration &amp; Marketing Engine)</span>
+        <span><a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">sitemap.xml</a> · <a href="../../downloads/index.html">PDFs &amp; Schemas</a> · <a href="mailto:hello@k2x.tech">hello@k2x.tech</a></span>
+      </footer>
+    </main>
+  </div>
+  <script src="../../assets/search.js" defer></script>
+</body>
+</html>

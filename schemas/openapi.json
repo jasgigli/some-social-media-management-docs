@@ -1,0 +1,107 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "SOME — Social Orchestration & Marketing Engine API",
+    "version": "1.0.0",
+    "description": "Public documentation summary of the SOME REST API & built-in MCP Server. For the live interactive specification of all 249 endpoints, visit https://some.k2x.tech/swagger.",
+    "contact": {
+      "name": "K2X Tech",
+      "url": "https://k2x.tech",
+      "email": "hello@k2x.tech"
+    }
+  },
+  "servers": [
+    { "url": "https://some.k2x.tech", "description": "Production" }
+  ],
+  "security": [
+    { "BearerAuth": [] },
+    { "ApiKeyAuth": [] }
+  ],
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Workspace API Token or OAuth 2.1 MCP access token"
+      },
+      "ApiKeyAuth": {
+        "type": "apiKey",
+        "in": "header",
+        "name": "x-api-key"
+      }
+    }
+  },
+  "paths": {
+    "/api/health": {
+      "get": {
+        "summary": "Liveness health probe",
+        "security": [],
+        "responses": {
+          "200": { "description": "Service is live" }
+        }
+      }
+    },
+    "/api/health/ready": {
+      "get": {
+        "summary": "Database readiness probe",
+        "security": [],
+        "responses": {
+          "200": { "description": "Database connection ready" }
+        }
+      }
+    },
+    "/api/mcp": {
+      "post": {
+        "summary": "MCP Server JSON-RPC 2.0 Streamable HTTP endpoint (21 tools)",
+        "responses": {
+          "200": { "description": "JSON-RPC 2.0 MCP response" },
+          "429": { "description": "Rate limit exceeded (120 req/min)" }
+        }
+      }
+    },
+    "/api/mcp/media/upload": {
+      "post": {
+        "summary": "Direct multipart media upload for AI agents",
+        "responses": {
+          "200": { "description": "Uploaded media URL and metadata" }
+        }
+      }
+    },
+    "/api/mcp/oauth/register": {
+      "post": {
+        "summary": "RFC 7591 OAuth 2.1 Dynamic Client Registration",
+        "security": [],
+        "responses": {
+          "201": { "description": "Registered OAuth client metadata" }
+        }
+      }
+    },
+    "/api/mcp/oauth/authorize": {
+      "get": {
+        "summary": "OAuth 2.1 + PKCE authorization endpoint",
+        "security": [],
+        "responses": {
+          "302": { "description": "Redirect to consent screen or callback" }
+        }
+      }
+    },
+    "/api/mcp/oauth/token": {
+      "post": {
+        "summary": "OAuth 2.1 token exchange and refresh",
+        "security": [],
+        "responses": {
+          "200": { "description": "Access and refresh tokens" }
+        }
+      }
+    },
+    "/api/doc/postman": {
+      "get": {
+        "summary": "Export Postman collection for the SOME REST API",
+        "security": [],
+        "responses": {
+          "200": { "description": "Postman collection JSON" }
+        }
+      }
+    }
+  }
+}

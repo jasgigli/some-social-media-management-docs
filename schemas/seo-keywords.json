@@ -1,0 +1,85 @@
+{
+  "brand": "SOME (Social Orchestration & Marketing Engine)",
+  "strategy": "SEO + AEO (Answer Engine Optimization) + GEO (Generative Engine Optimization) + AI Citation",
+  "clusters": [
+    {
+      "topic": "Core Product & Brand",
+      "keywords": [
+        "SOME social media manager",
+        "Social Orchestration and Marketing Engine",
+        "K2X Tech SOME",
+        "AI social media management platform",
+        "all-in-one social media scheduler",
+        "multi-channel social media publishing tool",
+        "unlimited team members social media tool",
+        "flat pricing social media scheduler $0 per seat"
+      ]
+    },
+    {
+      "topic": "AI Agents & MCP Server",
+      "keywords": [
+        "social media MCP server",
+        "connect Claude to social media",
+        "connect ChatGPT to social media",
+        "Model Context Protocol social media scheduling",
+        "OAuth 2.1 MCP server",
+        "AI agent social media automation",
+        "Cursor MCP social media",
+        "n8n social media MCP workflow",
+        "SOME Agent AI copywriting"
+      ]
+    },
+    {
+      "topic": "Platform-Specific Scheduling",
+      "keywords": [
+        "Facebook Pages scheduler",
+        "Instagram Reels scheduler",
+        "Instagram Trial Reels scheduling",
+        "LinkedIn PDF carousel scheduler",
+        "Meta Threads scheduler",
+        "TikTok video and photo carousel scheduler",
+        "YouTube Shorts scheduler",
+        "Bluesky AT Protocol scheduler",
+        "Mastodon ActivityPub scheduler",
+        "cross-post Bluesky Mastodon Threads"
+      ]
+    },
+    {
+      "topic": "Workflows & Agency Features",
+      "keywords": [
+        "bulk schedule social media Excel CSV",
+        "unified social media inbox 7 networks",
+        "client approval magic links social media",
+        "Kanban social media content approval workflow",
+        "PDF to Instagram carousel converter",
+        "failed post retry without duplicates",
+        "evergreen social media auto reposting",
+        "auto UTM builder social media scheduler",
+        "first comment scheduler Instagram LinkedIn Facebook"
+      ]
+    },
+    {
+      "topic": "Competitor Alternatives",
+      "keywords": [
+        "Hootsuite alternative unlimited users",
+        "Sprout Social alternative affordable",
+        "Buffer alternative MCP AI agent",
+        "Later alternative 8 networks",
+        "Publer alternative",
+        "Metricool alternative",
+        "Loomly alternative",
+        "Agorapulse alternative flat pricing"
+      ]
+    },
+    {
+      "topic": "Free Tools & Calculators",
+      "keywords": [
+        "free AI social caption generator",
+        "free LinkedIn PDF carousel previewer",
+        "free social post pre-flight checker",
+        "free UTM link builder",
+        "social media scheduler ROI calculator"
+      ]
+    }
+  ]
+}

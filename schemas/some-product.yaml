@@ -1,0 +1,86 @@
+brand:
+  name: SOME
+  full_name: Social Orchestration & Marketing Engine
+  tagline: AI Social Media Management, Multi-Channel Publishing & 21-Tool MCP Server with $0/Seat Unlimited Teams
+  website: https://some.k2x.tech
+  docs_site_url: https://k2xtech.github.io/some-social-media-management-docs
+  owner:
+    name: K2X Tech
+    website: https://k2x.tech
+    email: hello@k2x.tech
+    address: "Office 7B, 5th Floor, Mall of KPK, University Road, Peshawar 25120, Khyber Pakhtunkhwa, Pakistan"
+
+metrics:
+  active_social_networks: 8
+  unified_inbox_networks: 7
+  mcp_tools: 21
+  mcp_resources: 6
+  mcp_playbooks: 4
+  free_public_tools: 4
+  rbac_roles: 5
+  granular_permissions: 16
+  price_per_seat_usd: 0
+  token_encryption: AES-256
+
+plans:
+  - slug: free
+    name: Free Plan
+    price_monthly_usd: 0
+    price_yearly_usd: 0
+    credit_card_required: false
+    workspaces: 1
+    social_accounts: unlimited
+    team_members: unlimited
+    posts_per_month: 10
+    ai_credits_per_month: 5
+  - slug: premium
+    name: Premium Plan
+    badge: Recommended
+    price_monthly_usd: 19
+    price_yearly_usd: 190
+    price_lifetime_usd: 99
+    workspaces: 3
+    social_accounts: unlimited
+    team_members: unlimited
+    posts_per_month: unlimited
+    ai_credits_per_month: 150
+  - slug: pro
+    name: Pro Plan
+    badge: Agency Scale
+    price_monthly_usd: 49
+    price_yearly_usd: 490
+    price_lifetime_usd: 249
+    workspaces: 10
+    social_accounts: unlimited
+    team_members: unlimited
+    posts_per_month: unlimited
+    ai_credits_per_month: 800
+  - slug: enterprise
+    name: Enterprise Plan
+    pricing_model: custom
+    workspaces: custom
+    social_accounts: unlimited
+    team_members: unlimited
+    posts_per_month: unlimited
+    ai_credits_per_month: custom
+    sso: Microsoft Azure AD
+
+supported_platforms:
+  - facebook-pages
+  - instagram-professional
+  - linkedin-profiles-and-company-pages
+  - threads
+  - tiktok
+  - youtube-and-shorts
+  - bluesky
+  - mastodon
+
+endpoints:
+  web: https://some.k2x.tech
+  swagger: https://some.k2x.tech/swagger
+  mcp_server: https://some.k2x.tech/api/mcp
+  health_live: https://some.k2x.tech/api/health
+  health_ready: https://some.k2x.tech/api/health/ready
+  llms_txt: https://some.k2x.tech/llms.txt
+  llms_full_txt: https://some.k2x.tech/llms-full.txt
+  rss_feed: https://some.k2x.tech/feed.xml

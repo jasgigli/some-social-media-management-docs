@@ -1,0 +1,168 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+2 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+3 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+4 0 obj
+<< /Length 4790 >>
+stream
+0.059 0.463 0.431 rg
+0 749.89 595.28 92 re f
+0.043 0.231 0.212 rg
+0 745.89 595.28 4 re f
+1 1 1 rg
+BT /F2 20 Tf 48 799.89 Td (SOME - 8-Platform Specs Cheat Sheet) Tj ET
+BT /F1 10.5 Tf 48 777.89 Td (Character Limits, Media Formats, APIs & Native Capabilities) Tj ET
+BT /F1 8.5 Tf 48 761.89 Td (SOME by K2X Tech  |  https://some.k2x.tech  |  hello@k2x.tech  |  Updated: 2026-12-29) Tj ET
+0.059 0.125 0.114 rg
+0.902 0.957 0.945 rg
+48 687.89 499.28 42 re f
+0.059 0.463 0.431 rg
+48 687.89 3.5 42 re f
+0.043 0.231 0.212 rg
+BT /F2 9.3 Tf 60 713.89 Td (Quick reference for creators, social media managers, and developers publishing across) Tj ET
+BT /F2 9.3 Tf 60 700.89 Td (all 8 active social media networks in SOME.) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 661.89 Td (Facebook Pages) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 656.89 m 547.28 656.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 641.89 Td (API / Auth: Meta Graph API v22.0 | OAuth 2.0 \(Meta Business / Pages\)) Tj ET
+BT /F2 9.5 Tf 48 625.89 Td (Caption Limit: 63,206 characters | Unified Inbox: Yes | First Comment: Yes) Tj ET
+BT /F2 9.5 Tf 48 609.89 Td (Media Formats: Text, Single Image, Multi-Photo, Video, 3-Phase Reels, Photo/Video Stories,) Tj ET
+BT /F1 9.5 Tf 58 596.89 Td (Link Attachments) Tj ET
+BT /F2 9.5 Tf 48 580.89 Td (Key Features: Custom alt-text, Native first comments, Meta Ads & Leads sync, Page) Tj ET
+BT /F1 9.5 Tf 58 567.89 Td (insights, Unified Inbox replies) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 543.89 Td (Instagram Professional) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 538.89 m 547.28 538.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 523.89 Td (API / Auth: Meta Graph API v22.0 \(Instagram Content Publishing\) | OAuth 2.0 \(Instagram) Tj ET
+BT /F1 9.5 Tf 58 510.89 Td (Business / Creator\)) Tj ET
+BT /F2 9.5 Tf 48 494.89 Td (Caption Limit: 2,200 characters | Unified Inbox: Yes | First Comment: Yes) Tj ET
+BT /F2 9.5 Tf 48 478.89 Td (Media Formats: Feed Posts, Reels, Trial Reels, Stories, Multi-Item Carousels) Tj ET
+BT /F2 9.5 Tf 48 462.89 Td (Key Features: Up to 3 collaborators, Location tags, Cover frame/URL, Share-to-feed toggle,) Tj ET
+BT /F1 9.5 Tf 58 449.89 Td (People tags, Alt-text, Link lifting to first comment, Numeric media ID tracking) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 425.89 Td (LinkedIn \(Profiles & Company Pages\)) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 420.89 m 547.28 420.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 405.89 Td (API / Auth: LinkedIn Community Management & OpenID Connect API | OAuth 2.0 / OpenID) Tj ET
+BT /F1 9.5 Tf 58 392.89 Td (Connect) Tj ET
+BT /F2 9.5 Tf 48 376.89 Td (Caption Limit: 3,000 characters | Unified Inbox: Yes | First Comment: Yes) Tj ET
+BT /F2 9.5 Tf 48 360.89 Td (Media Formats: Text, Images, Video, Native PDF Document Carousels, Native Polls, Article) Tj ET
+BT /F1 9.5 Tf 58 347.89 Td (Link Cards) Tj ET
+BT /F2 9.5 Tf 48 331.89 Td (Key Features: Personal Profiles & Company Pages, Native PDF carousel upload, Native first) Tj ET
+BT /F1 9.5 Tf 58 318.89 Td (comments, Media link lifting to first comment, Visibility & resharing controls, Unified) Tj ET
+BT /F1 9.5 Tf 58 305.89 Td (Inbox replies) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 281.89 Td (Threads \(Meta Threads\)) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 276.89 m 547.28 276.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 261.89 Td (API / Auth: Meta Threads Graph API | OAuth 2.0) Tj ET
+BT /F2 9.5 Tf 48 245.89 Td (Caption Limit: 500 characters | Unified Inbox: Yes | First Comment: No) Tj ET
+BT /F2 9.5 Tf 48 229.89 Td (Media Formats: Text, Image, Video, Up to 20-Item Carousels, Native Polls) Tj ET
+BT /F2 9.5 Tf 48 213.89 Td (Key Features: Reply controls, Topic tags, Reply approvals, AI-disclosure flags, Unified) Tj ET
+BT /F1 9.5 Tf 58 200.89 Td (Inbox replies) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 176.89 Td (TikTok) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 171.89 m 547.28 171.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 156.89 Td (API / Auth: TikTok Content Posting API | OAuth 2.0) Tj ET
+BT /F2 9.5 Tf 48 140.89 Td (Caption Limit: 2,200 characters | Unified Inbox: No | First Comment: No) Tj ET
+BT /F2 9.5 Tf 48 124.88999999999999 Td (Media Formats: Direct Video, 1-35 Photo Carousels) Tj ET
+BT /F2 9.5 Tf 48 108.88999999999999 Td (Key Features: Creator privacy controls \(default PUBLIC_TO_EVERYONE post-audit\), Duet,) Tj ET
+BT /F1 9.5 Tf 58 95.88999999999999 Td (Stitch & Comment toggles, Commercial content disclosures, AI-generated content flags,) Tj ET
+BT /F1 9.5 Tf 58 82.88999999999999 Td (Exact 64-bit permalink tracking) Tj ET
+0.835 0.886 0.871 RG 0.5 w
+48 46 m 547.28 46 l S
+0.294 0.380 0.365 rg
+BT /F1 8 Tf 48 34 Td (SOME - Social Orchestration & Marketing Engine  |  K2X Tech  |  https://some.k2x.tech) Tj ET
+BT /F1 8 Tf 495.28 34 Td (Page 1 of 2) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2773 >>
+stream
+0.059 0.463 0.431 rg
+0 799.89 595.28 42 re f
+0.043 0.231 0.212 rg
+0 795.89 595.28 4 re f
+1 1 1 rg
+BT /F2 11 Tf 48 814.89 Td (SOME - 8-Platform Specs Cheat Sheet) Tj ET
+BT /F1 8.5 Tf 445.28 814.89 Td (some.k2x.tech) Tj ET
+0.059 0.125 0.114 rg
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 761.89 Td (YouTube & YouTube Shorts) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 756.89 m 547.28 756.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 741.89 Td (API / Auth: YouTube Data API v3 | OAuth 2.0 \(Google\)) Tj ET
+BT /F2 9.5 Tf 48 725.89 Td (Caption Limit: 5,000 characters | Unified Inbox: Yes | First Comment: No) Tj ET
+BT /F2 9.5 Tf 48 709.89 Td (Media Formats: Standard Videos \(Resumable Upload\), YouTube Shorts) Tj ET
+BT /F2 9.5 Tf 48 693.89 Td (Key Features: Titles, descriptions & search tags, Custom thumbnails, Categories & COPPA) Tj ET
+BT /F1 9.5 Tf 58 680.89 Td (settings, Privacy controls \(public/unlisted/private\), Unified Inbox comment replies) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 656.89 Td (Bluesky \(AT Protocol\)) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 651.89 m 547.28 651.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 636.89 Td (API / Auth: AT Protocol \(XRPC\) | Handle + App Password \(Custom PDS supported\)) Tj ET
+BT /F2 9.5 Tf 48 620.89 Td (Caption Limit: 300 characters | Unified Inbox: Yes | First Comment: No) Tj ET
+BT /F2 9.5 Tf 48 604.89 Td (Media Formats: Text, Images, Video, Link Cards) Tj ET
+BT /F2 9.5 Tf 48 588.89 Td (Key Features: UTF-8 byte-accurate Rich Text Facets \(links, #hashtags, @mentions\),) Tj ET
+BT /F1 9.5 Tf 58 575.89 Td (Automatic image optimization, Threadgate reply controls, Live deletion, Unified Inbox) Tj ET
+BT /F1 9.5 Tf 58 562.89 Td (replies, Post analytics) Tj ET
+0.059 0.463 0.431 rg
+BT /F2 12.5 Tf 48 538.89 Td (Mastodon \(Federated ActivityPub\)) Tj ET
+0.835 0.886 0.871 RG 0.8 w
+48 533.89 m 547.28 533.89 l S
+0.059 0.125 0.114 rg
+BT /F2 9.5 Tf 48 518.89 Td (API / Auth: Mastodon REST API \(ActivityPub\) | Zero-Config Dynamic OAuth 2.0 \(any HTTPS) Tj ET
+BT /F1 9.5 Tf 58 505.89 Td (instance\)) Tj ET
+BT /F2 9.5 Tf 48 489.89 Td (Caption Limit: 500 characters | Unified Inbox: Yes | First Comment: No) Tj ET
+BT /F2 9.5 Tf 48 473.89 Td (Media Formats: Text, Images, Video, Native Polls) Tj ET
+BT /F2 9.5 Tf 48 457.89 Td (Key Features: Automatic instance character-limit detection, Async media uploads,) Tj ET
+BT /F1 9.5 Tf 58 444.89 Td (Visibility levels & Content Warnings, Language tags, Live deletion, Unified Inbox replies,) Tj ET
+BT /F1 9.5 Tf 58 431.89 Td (Follower/status analytics) Tj ET
+0.835 0.886 0.871 RG 0.5 w
+48 46 m 547.28 46 l S
+0.294 0.380 0.365 rg
+BT /F1 8 Tf 48 34 Td (SOME - Social Orchestration & Marketing Engine  |  K2X Tech  |  https://some.k2x.tech) Tj ET
+BT /F1 8 Tf 495.28 34 Td (Page 2 of 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 3 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 1 0 R /F2 2 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Type /Catalog /Pages 3 0 R >>
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000079 00000 n 
+0000000154 00000 n 
+0000000217 00000 n 
+0000005059 00000 n 
+0000005201 00000 n 
+0000008026 00000 n 
+0000008168 00000 n 
+trailer
+<< /Size 9 /Root 8 0 R >>
+startxref
+8217
+%%EOF

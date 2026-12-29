@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SOME Documentation — AI Social Media Management &amp; 21-Tool MCP Server</title>
+  <meta name="description" content="Official A-to-Z public documentation for SOME (Social Orchestration &amp; Marketing Engine) by K2X Tech. Guides, tutorials, 8 social platforms, 21-tool MCP server, REST API, PDFs, JSON/YAML specs, and FAQ." />
+  <meta name="keywords" content="SOME social media manager, Social Orchestration and Marketing Engine, AI social media management docs, social media MCP server, flat pricing social media scheduler, K2X Tech" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="K2X Tech" />
+  <link rel="canonical" href="https://k2xtech.github.io/some-social-media-management-docs/" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="SOME Documentation RSS Feed" href="./feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SOME Documentation" />
+  <meta property="og:title" content="SOME Documentation — AI Social Media Management &amp; 21-Tool MCP Server" />
+  <meta property="og:description" content="Official A-to-Z public documentation for SOME (Social Orchestration &amp; Marketing Engine) by K2X Tech. Guides, tutorials, 8 social platforms, 21-tool MCP server, REST API, PDFs, JSON/YAML specs, and FAQ." />
+  <meta property="og:url" content="https://k2xtech.github.io/some-social-media-management-docs/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="SOME Documentation — AI Social Media Management &amp; 21-Tool MCP Server" />
+  <meta name="twitter:description" content="Official A-to-Z public documentation for SOME (Social Orchestration &amp; Marketing Engine) by K2X Tech. Guides, tutorials, 8 social platforms, 21-tool MCP server, REST API, PDFs, JSON/YAML specs, and FAQ." />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech","email":"hello@k2x.tech","address":{"@type":"PostalAddress","streetAddress":"Office 7B, 5th Floor, Mall of KPK, University Road","addressLocality":"Peshawar","postalCode":"25120","addressRegion":"Khyber Pakhtunkhwa","addressCountry":"PK"}},{"@type":"SoftwareApplication","name":"SOME — Social Orchestration & Marketing Engine","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://some.k2x.tech","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Docs Home","item":"https://k2xtech.github.io/some-social-media-management-docs/"}]},{"@type":"WebSite","name":"SOME Documentation","url":"https://k2xtech.github.io/some-social-media-management-docs/","description":"Official A-to-Z public documentation for SOME (Social Orchestration & Marketing Engine) by K2X Tech. Guides, tutorials, 8 social platforms, 21-tool MCP server, REST API, PDFs, JSON/YAML specs, and FAQ."}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation">☰</button>
+      <a class="brand" href="./index.html">
+        <span class="brand-badge">SOME</span>
+        <span>Docs</span>
+        <span class="brand-sub">Social Orchestration &amp; Marketing Engine</span>
+      </a>
+    </div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="docs-search" class="search-input" type="search" placeholder="Search docs, platforms, MCP, FAQ…" data-base="./" autocomplete="off" />
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <a class="btn btn-primary" href="https://some.k2x.tech" target="_blank" rel="noopener">Launch SOME</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation Navigation">
+      <div class="nav-group">
+      <div class="nav-title">Getting Started</div>
+      <a class="nav-link active" href="./index.html">Documentation Home</a>
+      <a class="nav-link" href="./what-is-some/index.html">What is SOME?</a>
+      <a class="nav-link" href="./features/index.html">Features A–Z</a>
+      <a class="nav-link" href="./one-pager/index.html">One-Pager Guideline</a>
+      <a class="nav-link" href="./pricing/index.html">Pricing ($0/Seat)</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">8 Social Platforms</div>
+      <a class="nav-link" href="./platforms/index.html">All Platforms Hub</a>
+      <a class="nav-link" href="./platforms/facebook/index.html">Facebook Pages</a>
+      <a class="nav-link" href="./platforms/instagram/index.html">Instagram Professional</a>
+      <a class="nav-link" href="./platforms/linkedin/index.html">LinkedIn</a>
+      <a class="nav-link" href="./platforms/threads/index.html">Threads</a>
+      <a class="nav-link" href="./platforms/tiktok/index.html">TikTok</a>
+      <a class="nav-link" href="./platforms/youtube/index.html">YouTube &amp; YouTube Shorts</a>
+      <a class="nav-link" href="./platforms/bluesky/index.html">Bluesky</a>
+      <a class="nav-link" href="./platforms/mastodon/index.html">Mastodon</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Tutorials &amp; Guides</div>
+      <a class="nav-link" href="./tutorials/index.html">Tutorials Hub</a>
+      <a class="nav-link" href="./tutorials/quickstart/index.html">5-Minute Quickstart</a>
+      <a class="nav-link" href="./tutorials/connect-facebook-pages/index.html">Connect Facebook Pages</a>
+      <a class="nav-link" href="./tutorials/bulk-excel-csv-scheduling/index.html">Bulk Excel/CSV Scheduling</a>
+      <a class="nav-link" href="./tutorials/connect-claude-chatgpt-mcp/index.html">Connect Claude &amp; ChatGPT (MCP)</a>
+      <a class="nav-link" href="./tutorials/client-approval-magic-links/index.html">Client Approval Magic Links</a>
+      <a class="nav-link" href="./tutorials/linkedin-pdf-carousel-guide/index.html">LinkedIn PDF Carousels</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Technical &amp; Developers</div>
+      <a class="nav-link" href="./technical/index.html">Technical Docs Hub</a>
+      <a class="nav-link" href="./technical/architecture/index.html">System Architecture</a>
+      <a class="nav-link" href="./technical/rest-api/index.html">REST API &amp; Swagger</a>
+      <a class="nav-link" href="./technical/mcp-server/index.html">MCP Server (21 Tools)</a>
+      <a class="nav-link" href="./technical/security-privacy/index.html">Security, Privacy &amp; Encryption</a>
+      <a class="nav-link" href="./technical/roles-rbac-workflows/index.html">Roles, RBAC &amp; Workflows</a>
+      <a class="nav-link" href="./technical/deployment-guide/index.html">Deployment &amp; Operations</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Reference &amp; Downloads</div>
+      <a class="nav-link" href="./alternatives/index.html">Competitor Alternatives</a>
+      <a class="nav-link" href="./faq/index.html">Complete FAQ</a>
+      <a class="nav-link" href="./glossary/index.html">Glossary A–Z</a>
+      <a class="nav-link" href="./downloads/index.html">Downloads (PDF/JSON/YAML)</a>
+    </div>
+    </aside>
+    <main class="content">
+      
+      
+<div class="hero">
+  <span class="eyebrow">Official Public Documentation · K2X Tech</span>
+  <h1>SOME — Social Orchestration &amp; Marketing Engine</h1>
+  <p>Complete A-to-Z user guides, platform specs, step-by-step tutorials, REST API &amp; 21-tool MCP Server reference, PDFs, JSON/YAML schemas, and FAQ for managing 8 social networks with <strong>unlimited team members at $0/seat</strong>.</p>
+  <div class="hero-actions">
+    <a class="btn" href="what-is-some/index.html">Start Here: What is SOME?</a>
+    <a class="btn btn-ghost" href="tutorials/quickstart/index.html">5-Minute Quickstart</a>
+    <a class="btn btn-ghost" href="downloads/index.html">Download PDFs &amp; Schemas</a>
+    <a class="btn btn-ghost" href="https://some.k2x.tech" target="_blank" rel="noopener">Open App ↗</a>
+  </div>
+</div>
+
+<div class="stats">
+  <div class="stat"><strong>8</strong><span>Active Social Networks</span></div>
+  <div class="stat"><strong>7</strong><span>Unified Inbox Networks</span></div>
+  <div class="stat"><strong>21</strong><span>MCP AI-Agent Tools</span></div>
+  <div class="stat"><strong>$0/seat</strong><span>Unlimited Team Members</span></div>
+  <div class="stat"><strong>249</strong><span>REST &amp; MCP API Routes</span></div>
+</div>
+
+<h2>Explore the Documentation</h2>
+<div class="grid">
+  <a class="card" href="what-is-some/index.html"><h3>What is SOME?</h3><p>Plain-English overview, brand identity, who it is built for, and core differentiators.</p></a>
+  <a class="card" href="features/index.html"><h3>Features A–Z</h3><p>Composer, Bulk Post Studio, Unified Inbox, Media Studio, PDF-to-Carousel, Kanban &amp; SOME Agent.</p></a>
+  <a class="card" href="platforms/index.html"><h3>All 8 Social Platforms</h3><p>Dedicated indexable specs for Facebook, Instagram, LinkedIn, Threads, TikTok, YouTube, Bluesky &amp; Mastodon.</p></a>
+  <a class="card" href="tutorials/index.html"><h3>Tutorials &amp; Playbooks</h3><p>Step-by-step setup guides for quickstart, Excel/CSV bulk scheduling, MCP, and client approvals.</p></a>
+  <a class="card" href="technical/mcp-server/index.html"><h3>21-Tool MCP Server</h3><p>Connect Claude, ChatGPT, Cursor &amp; Antigravity with OAuth 2.1 + PKCE and Safety Guardrails.</p></a>
+  <a class="card" href="technical/architecture/index.html"><h3>Technical Architecture</h3><p>Next.js 16 stack, 38 Prisma models, REST API, security, RBAC &amp; deployment operations.</p></a>
+  <a class="card" href="pricing/index.html"><h3>Flat Space Pricing</h3><p>Free forever ($0), Premium ($19/mo), Pro ($49/mo), Enterprise — unlimited accounts &amp; seats.</p></a>
+  <a class="card" href="alternatives/index.html"><h3>Alternatives &amp; Comparisons</h3><p>Compare SOME against Hootsuite, Sprout Social, Buffer, Later, Publer, Metricool, Loomly &amp; Agorapulse.</p></a>
+  <a class="card" href="faq/index.html"><h3>Complete FAQ</h3><p>Authoritative answers optimized for users, Google featured snippets, and AI search engines.</p></a>
+  <a class="card" href="one-pager/index.html"><h3>One-Pager Guideline</h3><p>Executive summary sheet with instant PDF download and print-ready layout.</p></a>
+  <a class="card" href="downloads/index.html"><h3>Downloads Center</h3><p>All 5 PDFs, OpenAPI JSON/YAML, MCP catalog JSON/YAML, FAQ JSON, CSV template &amp; Markdown.</p></a>
+  <a class="card" href="glossary/index.html"><h3>Glossary A–Z</h3><p>Clear definitions for social media, MCP, OAuth 2.1, AT Protocol, ActivityPub, AEO &amp; GEO.</p></a>
+</div>
+
+<h2>Free Public Social Media Tools</h2>
+<div class="grid">
+  <a class="card" href="https://some.k2x.tech/tools/ai-caption-generator" target="_blank" rel="noopener"><h3>AI Social Caption &amp; Hashtag Generator ↗</h3><p>Generate native captions and hashtags for all 8 networks (2 free tries/IP/24h, no signup).</p></a>
+<a class="card" href="https://some.k2x.tech/tools/linkedin-pdf-carousel-previewer" target="_blank" rel="noopener"><h3>LinkedIn PDF Carousel Previewer ↗</h3><p>Browser-side PDF slide renderer inside a realistic LinkedIn feed frame.</p></a>
+<a class="card" href="https://some.k2x.tech/tools/social-post-preflight-utm-builder" target="_blank" rel="noopener"><h3>8-Network Social Pre-Flight Checker &amp; UTM Builder ↗</h3><p>Live character limits, media checks, 1-click Auto-Trim, and UTM campaign URL builder.</p></a>
+<a class="card" href="https://some.k2x.tech/tools/savings-calculator" target="_blank" rel="noopener"><h3>Per-Seat vs. Flat Space Savings Calculator ↗</h3><p>Compare per-seat schedulers against SOME's flat $0/seat Space plans.</p></a>
+</div>
+
+      <nav class="pager" aria-label="Page Navigation">
+        <div></div>
+        <div class="next"><a href="./what-is-some/index.html"><small>Next →</small><strong>What is SOME?</strong></a></div>
+      </nav>
+      <footer class="site-footer">
+        <span>© 2026 <a href="https://k2x.tech" target="_blank" rel="noopener">K2X Tech</a> · SOME (Social Orchestration &amp; Marketing Engine)</span>
+        <span><a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a> · <a href="./downloads/index.html">PDFs &amp; Schemas</a> · <a href="mailto:hello@k2x.tech">hello@k2x.tech</a></span>
+      </footer>
+    </main>
+  </div>
+  <script src="./assets/search.js" defer></script>
+</body>
+</html>

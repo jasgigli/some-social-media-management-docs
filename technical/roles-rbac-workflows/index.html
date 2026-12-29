@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Roles, RBAC Matrix &amp; Background Workflows — SOME</title>
+  <meta name="description" content="5-tier RBAC hierarchy, 16 granular permissions, cron publishing/analytics queues, Stripe billing, and AI usage metering in SOME." />
+  <meta name="keywords" content="RBAC roles, social media team permissions, cron publishing, Stripe billing" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="K2X Tech" />
+  <link rel="canonical" href="https://k2xtech.github.io/some-social-media-management-docs/technical/roles-rbac-workflows/" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="SOME Documentation RSS Feed" href="../../feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SOME Documentation" />
+  <meta property="og:title" content="Roles, RBAC Matrix &amp; Background Workflows — SOME" />
+  <meta property="og:description" content="5-tier RBAC hierarchy, 16 granular permissions, cron publishing/analytics queues, Stripe billing, and AI usage metering in SOME." />
+  <meta property="og:url" content="https://k2xtech.github.io/some-social-media-management-docs/technical/roles-rbac-workflows/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Roles, RBAC Matrix &amp; Background Workflows — SOME" />
+  <meta name="twitter:description" content="5-tier RBAC hierarchy, 16 granular permissions, cron publishing/analytics queues, Stripe billing, and AI usage metering in SOME." />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech","email":"hello@k2x.tech","address":{"@type":"PostalAddress","streetAddress":"Office 7B, 5th Floor, Mall of KPK, University Road","addressLocality":"Peshawar","postalCode":"25120","addressRegion":"Khyber Pakhtunkhwa","addressCountry":"PK"}},{"@type":"SoftwareApplication","name":"SOME — Social Orchestration & Marketing Engine","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://some.k2x.tech","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Docs Home","item":"https://k2xtech.github.io/some-social-media-management-docs/"},{"@type":"ListItem","position":2,"name":"Roles, RBAC Matrix & Background Workflows","item":"https://k2xtech.github.io/some-social-media-management-docs/technical/roles-rbac-workflows/"}]},{"@type":"TechArticle","headline":"Roles, RBAC Matrix & Background Workflows — SOME","description":"5-tier RBAC hierarchy, 16 granular permissions, cron publishing/analytics queues, Stripe billing, and AI usage metering in SOME.","dateModified":"2026-12-29","author":{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech"},"mainEntityOfPage":"https://k2xtech.github.io/some-social-media-management-docs/technical/roles-rbac-workflows/"}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation">☰</button>
+      <a class="brand" href="../../index.html">
+        <span class="brand-badge">SOME</span>
+        <span>Docs</span>
+        <span class="brand-sub">Social Orchestration &amp; Marketing Engine</span>
+      </a>
+    </div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="docs-search" class="search-input" type="search" placeholder="Search docs, platforms, MCP, FAQ…" data-base="../../" autocomplete="off" />
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <a class="btn btn-primary" href="https://some.k2x.tech" target="_blank" rel="noopener">Launch SOME</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation Navigation">
+      <div class="nav-group">
+      <div class="nav-title">Getting Started</div>
+      <a class="nav-link" href="../../index.html">Documentation Home</a>
+      <a class="nav-link" href="../../what-is-some/index.html">What is SOME?</a>
+      <a class="nav-link" href="../../features/index.html">Features A–Z</a>
+      <a class="nav-link" href="../../one-pager/index.html">One-Pager Guideline</a>
+      <a class="nav-link" href="../../pricing/index.html">Pricing ($0/Seat)</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">8 Social Platforms</div>
+      <a class="nav-link" href="../../platforms/index.html">All Platforms Hub</a>
+      <a class="nav-link" href="../../platforms/facebook/index.html">Facebook Pages</a>
+      <a class="nav-link" href="../../platforms/instagram/index.html">Instagram Professional</a>
+      <a class="nav-link" href="../../platforms/linkedin/index.html">LinkedIn</a>
+      <a class="nav-link" href="../../platforms/threads/index.html">Threads</a>
+      <a class="nav-link" href="../../platforms/tiktok/index.html">TikTok</a>
+      <a class="nav-link" href="../../platforms/youtube/index.html">YouTube &amp; YouTube Shorts</a>
+      <a class="nav-link" href="../../platforms/bluesky/index.html">Bluesky</a>
+      <a class="nav-link" href="../../platforms/mastodon/index.html">Mastodon</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Tutorials &amp; Guides</div>
+      <a class="nav-link" href="../../tutorials/index.html">Tutorials Hub</a>
+      <a class="nav-link" href="../../tutorials/quickstart/index.html">5-Minute Quickstart</a>
+      <a class="nav-link" href="../../tutorials/connect-facebook-pages/index.html">Connect Facebook Pages</a>
+      <a class="nav-link" href="../../tutorials/bulk-excel-csv-scheduling/index.html">Bulk Excel/CSV Scheduling</a>
+      <a class="nav-link" href="../../tutorials/connect-claude-chatgpt-mcp/index.html">Connect Claude &amp; ChatGPT (MCP)</a>
+      <a class="nav-link" href="../../tutorials/client-approval-magic-links/index.html">Client Approval Magic Links</a>
+      <a class="nav-link" href="../../tutorials/linkedin-pdf-carousel-guide/index.html">LinkedIn PDF Carousels</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Technical &amp; Developers</div>
+      <a class="nav-link" href="../../technical/index.html">Technical Docs Hub</a>
+      <a class="nav-link" href="../../technical/architecture/index.html">System Architecture</a>
+      <a class="nav-link" href="../../technical/rest-api/index.html">REST API &amp; Swagger</a>
+      <a class="nav-link" href="../../technical/mcp-server/index.html">MCP Server (21 Tools)</a>
+      <a class="nav-link" href="../../technical/security-privacy/index.html">Security, Privacy &amp; Encryption</a>
+      <a class="nav-link active" href="../../technical/roles-rbac-workflows/index.html">Roles, RBAC &amp; Workflows</a>
+      <a class="nav-link" href="../../technical/deployment-guide/index.html">Deployment &amp; Operations</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Reference &amp; Downloads</div>
+      <a class="nav-link" href="../../alternatives/index.html">Competitor Alternatives</a>
+      <a class="nav-link" href="../../faq/index.html">Complete FAQ</a>
+      <a class="nav-link" href="../../glossary/index.html">Glossary A–Z</a>
+      <a class="nav-link" href="../../downloads/index.html">Downloads (PDF/JSON/YAML)</a>
+    </div>
+    </aside>
+    <main class="content">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Docs Home</a> <span>›</span> <span>Technical</span> <span>›</span> <span>Roles, RBAC Matrix &amp; Background Workflows</span></nav>
+      
+<article>
+  <h1>Roles, RBAC &amp; Background Workflows</h1>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Role</th><th>Scope</th><th>Capabilities</th></tr></thead>
+      <tbody>
+        <tr><td><code>SUPER_ADMIN</code></td><td>Platform-wide</td><td>Full platform governance, plans, system config, all Spaces</td></tr>
+        <tr><td><code>ADMIN</code></td><td>Platform / Org</td><td>Administrative governance across assigned Spaces</td></tr>
+        <tr><td><code>OWNER</code></td><td>Workspace</td><td>Full Space control, billing, members, roles, API tokens</td></tr>
+        <tr><td><code>MANAGER</code></td><td>Workspace</td><td>Publishing, scheduling, approvals, analytics, connections, ads</td></tr>
+        <tr><td><code>CREATOR</code></td><td>Workspace</td><td>Drafts, content ideas, media uploads, submit for approval</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Automated Cron Jobs</h2>
+  <ul>
+    <li><code>/api/cron/publish-scheduled</code> — every 1 minute (atomic job locking)</li>
+    <li><code>/api/cron/sync-analytics</code> — every 15 minutes</li>
+    <li><code>/api/cron/cleanup-database</code> — daily at 00:00 UTC</li>
+  </ul>
+</article>
+
+      <nav class="pager" aria-label="Page Navigation">
+        <div><a href="../../technical/security-privacy/index.html"><small>← Previous</small><strong>Security, Encryption &amp; Privacy</strong></a></div>
+        <div class="next"><a href="../../technical/deployment-guide/index.html"><small>Next →</small><strong>Deployment &amp; Operations Guide</strong></a></div>
+      </nav>
+      <footer class="site-footer">
+        <span>© 2026 <a href="https://k2x.tech" target="_blank" rel="noopener">K2X Tech</a> · SOME (Social Orchestration &amp; Marketing Engine)</span>
+        <span><a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">sitemap.xml</a> · <a href="../../downloads/index.html">PDFs &amp; Schemas</a> · <a href="mailto:hello@k2x.tech">hello@k2x.tech</a></span>
+      </footer>
+    </main>
+  </div>
+  <script src="../../assets/search.js" defer></script>
+</body>
+</html>

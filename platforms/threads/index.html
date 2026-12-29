@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Threads (Meta Threads) Scheduler &amp; API Guide — SOME Documentation</title>
+  <meta name="description" content="How to schedule, publish, optimize, and analyze Threads (Meta Threads) posts using SOME. Caption limit: 500 chars, Meta Threads Graph API, formats: Text, Image, Video, Up to 20-Item Carousels, Native Polls." />
+  <meta name="keywords" content="Threads (Meta Threads) scheduler, threads automation, Threads (Meta Threads) API, SOME social media manager" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="K2X Tech" />
+  <link rel="canonical" href="https://k2xtech.github.io/some-social-media-management-docs/platforms/threads/" />
+  <link rel="manifest" href="../../manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="SOME Documentation RSS Feed" href="../../feed.xml" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SOME Documentation" />
+  <meta property="og:title" content="Threads (Meta Threads) Scheduler &amp; API Guide — SOME Documentation" />
+  <meta property="og:description" content="How to schedule, publish, optimize, and analyze Threads (Meta Threads) posts using SOME. Caption limit: 500 chars, Meta Threads Graph API, formats: Text, Image, Video, Up to 20-Item Carousels, Native Polls." />
+  <meta property="og:url" content="https://k2xtech.github.io/some-social-media-management-docs/platforms/threads/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Threads (Meta Threads) Scheduler &amp; API Guide — SOME Documentation" />
+  <meta name="twitter:description" content="How to schedule, publish, optimize, and analyze Threads (Meta Threads) posts using SOME. Caption limit: 500 chars, Meta Threads Graph API, formats: Text, Image, Video, Up to 20-Item Carousels, Native Polls." />
+  <link rel="stylesheet" href="../../assets/styles.css" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech","email":"hello@k2x.tech","address":{"@type":"PostalAddress","streetAddress":"Office 7B, 5th Floor, Mall of KPK, University Road","addressLocality":"Peshawar","postalCode":"25120","addressRegion":"Khyber Pakhtunkhwa","addressCountry":"PK"}},{"@type":"SoftwareApplication","name":"SOME — Social Orchestration & Marketing Engine","applicationCategory":"BusinessApplication","operatingSystem":"Web","url":"https://some.k2x.tech","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Docs Home","item":"https://k2xtech.github.io/some-social-media-management-docs/"},{"@type":"ListItem","position":2,"name":"Threads (Meta Threads) Scheduler & API Guide","item":"https://k2xtech.github.io/some-social-media-management-docs/platforms/threads/"}]},{"@type":"TechArticle","headline":"Threads (Meta Threads) Scheduler & API Guide — SOME Documentation","description":"How to schedule, publish, optimize, and analyze Threads (Meta Threads) posts using SOME. Caption limit: 500 chars, Meta Threads Graph API, formats: Text, Image, Video, Up to 20-Item Carousels, Native Polls.","dateModified":"2026-12-29","author":{"@type":"Organization","name":"K2X Tech","url":"https://k2x.tech"},"mainEntityOfPage":"https://k2xtech.github.io/some-social-media-management-docs/platforms/threads/"}]}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div style="display:flex;align-items:center;gap:10px;">
+      <button id="menu-toggle" class="menu-toggle" aria-label="Toggle Navigation">☰</button>
+      <a class="brand" href="../../index.html">
+        <span class="brand-badge">SOME</span>
+        <span>Docs</span>
+        <span class="brand-sub">Social Orchestration &amp; Marketing Engine</span>
+      </a>
+    </div>
+    <div class="topbar-actions">
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="docs-search" class="search-input" type="search" placeholder="Search docs, platforms, MCP, FAQ…" data-base="../../" autocomplete="off" />
+        <div id="search-results" class="search-results"></div>
+      </div>
+      <a class="btn btn-primary" href="https://some.k2x.tech" target="_blank" rel="noopener">Launch SOME</a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside id="sidebar" class="sidebar" aria-label="Documentation Navigation">
+      <div class="nav-group">
+      <div class="nav-title">Getting Started</div>
+      <a class="nav-link" href="../../index.html">Documentation Home</a>
+      <a class="nav-link" href="../../what-is-some/index.html">What is SOME?</a>
+      <a class="nav-link" href="../../features/index.html">Features A–Z</a>
+      <a class="nav-link" href="../../one-pager/index.html">One-Pager Guideline</a>
+      <a class="nav-link" href="../../pricing/index.html">Pricing ($0/Seat)</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">8 Social Platforms</div>
+      <a class="nav-link" href="../../platforms/index.html">All Platforms Hub</a>
+      <a class="nav-link" href="../../platforms/facebook/index.html">Facebook Pages</a>
+      <a class="nav-link" href="../../platforms/instagram/index.html">Instagram Professional</a>
+      <a class="nav-link" href="../../platforms/linkedin/index.html">LinkedIn</a>
+      <a class="nav-link active" href="../../platforms/threads/index.html">Threads</a>
+      <a class="nav-link" href="../../platforms/tiktok/index.html">TikTok</a>
+      <a class="nav-link" href="../../platforms/youtube/index.html">YouTube &amp; YouTube Shorts</a>
+      <a class="nav-link" href="../../platforms/bluesky/index.html">Bluesky</a>
+      <a class="nav-link" href="../../platforms/mastodon/index.html">Mastodon</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Tutorials &amp; Guides</div>
+      <a class="nav-link" href="../../tutorials/index.html">Tutorials Hub</a>
+      <a class="nav-link" href="../../tutorials/quickstart/index.html">5-Minute Quickstart</a>
+      <a class="nav-link" href="../../tutorials/connect-facebook-pages/index.html">Connect Facebook Pages</a>
+      <a class="nav-link" href="../../tutorials/bulk-excel-csv-scheduling/index.html">Bulk Excel/CSV Scheduling</a>
+      <a class="nav-link" href="../../tutorials/connect-claude-chatgpt-mcp/index.html">Connect Claude &amp; ChatGPT (MCP)</a>
+      <a class="nav-link" href="../../tutorials/client-approval-magic-links/index.html">Client Approval Magic Links</a>
+      <a class="nav-link" href="../../tutorials/linkedin-pdf-carousel-guide/index.html">LinkedIn PDF Carousels</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Technical &amp; Developers</div>
+      <a class="nav-link" href="../../technical/index.html">Technical Docs Hub</a>
+      <a class="nav-link" href="../../technical/architecture/index.html">System Architecture</a>
+      <a class="nav-link" href="../../technical/rest-api/index.html">REST API &amp; Swagger</a>
+      <a class="nav-link" href="../../technical/mcp-server/index.html">MCP Server (21 Tools)</a>
+      <a class="nav-link" href="../../technical/security-privacy/index.html">Security, Privacy &amp; Encryption</a>
+      <a class="nav-link" href="../../technical/roles-rbac-workflows/index.html">Roles, RBAC &amp; Workflows</a>
+      <a class="nav-link" href="../../technical/deployment-guide/index.html">Deployment &amp; Operations</a>
+    </div>
+<div class="nav-group">
+      <div class="nav-title">Reference &amp; Downloads</div>
+      <a class="nav-link" href="../../alternatives/index.html">Competitor Alternatives</a>
+      <a class="nav-link" href="../../faq/index.html">Complete FAQ</a>
+      <a class="nav-link" href="../../glossary/index.html">Glossary A–Z</a>
+      <a class="nav-link" href="../../downloads/index.html">Downloads (PDF/JSON/YAML)</a>
+    </div>
+    </aside>
+    <main class="content">
+      <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../index.html">Docs Home</a> <span>›</span> <span>Platforms</span> <span>›</span> <span>Threads (Meta Threads) Scheduler &amp; API Guide</span></nav>
+      
+<article>
+  <div class="meta-row">
+    <span class="pill">Meta Threads Graph API</span>
+    <span class="pill">500 char limit</span>
+    <span class="pill">Unified Inbox</span>
+    
+  </div>
+  <h1>Threads (Meta Threads) Scheduler &amp; Integration Guide</h1>
+  <p class="lead">Connect and publish natively to <strong>Threads (Meta Threads)</strong> from your SOME workspace using <strong>OAuth 2.0</strong>.</p>
+
+  <h2>Supported Media Formats</h2>
+  <ul><li>Text</li><li>Image</li><li>Video</li><li>Up to 20-Item Carousels</li><li>Native Polls</li></ul>
+
+  <h2>Native Features &amp; Controls</h2>
+  <ul><li>Reply controls</li><li>Topic tags</li><li>Reply approvals</li><li>AI-disclosure flags</li><li>Unified Inbox replies</li></ul>
+
+  <h2>Technical Integration Details</h2>
+  <div class="table-wrap">
+    <table>
+      <tbody>
+        <tr><th>API / Protocol</th><td>Meta Threads Graph API</td></tr>
+        <tr><th>Authentication</th><td>OAuth 2.0</td></tr>
+        <tr><th>Caption Limit</th><td>500 characters</td></tr>
+        <tr><th>Media Required</th><td>No (text posts supported)</td></tr>
+        <tr><th>Unified Inbox Replies</th><td>Supported</td></tr>
+        <tr><th>Native First Comment</th><td>—</td></tr>
+        <tr><th>Auto-UTM Tagging</th><td>Supported</td></tr>
+        <tr><th>OAuth Callback URL</th><td><code>https://some.k2x.tech/api/integrations/threads/callback</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p><a class="btn btn-primary" href="https://some.k2x.tech/platforms/threads-scheduler" target="_blank" rel="noopener">Open Threads (Meta Threads) Product Page ↗</a></p>
+</article>
+
+      <nav class="pager" aria-label="Page Navigation">
+        <div><a href="../../platforms/linkedin/index.html"><small>← Previous</small><strong>LinkedIn (Profiles &amp; Company Pages) Scheduler &amp; API Guide</strong></a></div>
+        <div class="next"><a href="../../platforms/tiktok/index.html"><small>Next →</small><strong>TikTok Scheduler &amp; API Guide</strong></a></div>
+      </nav>
+      <footer class="site-footer">
+        <span>© 2026 <a href="https://k2x.tech" target="_blank" rel="noopener">K2X Tech</a> · SOME (Social Orchestration &amp; Marketing Engine)</span>
+        <span><a href="../../llms.txt">llms.txt</a> · <a href="../../sitemap.xml">sitemap.xml</a> · <a href="../../downloads/index.html">PDFs &amp; Schemas</a> · <a href="mailto:hello@k2x.tech">hello@k2x.tech</a></span>
+      </footer>
+    </main>
+  </div>
+  <script src="../../assets/search.js" defer></script>
+</body>
+</html>

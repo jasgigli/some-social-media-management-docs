@@ -1,0 +1,49 @@
+server:
+  name: SOME MCP Server
+  endpoint: https://some.k2x.tech/api/mcp
+  transport: Streamable HTTP (JSON-RPC 2.0)
+  rate_limit: 120 requests/minute per API token
+  oauth_2_1:
+    authorize: https://some.k2x.tech/api/mcp/oauth/authorize
+    token: https://some.k2x.tech/api/mcp/oauth/token
+    register: https://some.k2x.tech/api/mcp/oauth/register
+    revoke: https://some.k2x.tech/api/mcp/oauth/revoke
+
+safety_modes:
+  - READ_ONLY
+  - DRAFT_AND_REVIEW # default
+  - FULL_AUTONOMOUS
+
+tool_groups:
+  workspace:
+    - get_workspace_overview
+    - list_connected_accounts
+  publishing:
+    - create_post
+    - list_posts
+    - get_post_details
+    - update_or_reschedule_post
+    - retry_failed_channels
+    - bulk_schedule_posts
+  media:
+    - request_media_upload_url
+    - create_media_upload_link
+    - list_workspace_media
+    - upload_media
+  ideas_and_approval:
+    - create_content_idea
+    - list_content_ideas
+    - update_idea_status
+    - generate_client_approval_link
+  inbox_and_analytics:
+    - list_inbox_comments
+    - reply_to_inbox_comment
+    - get_analytics_summary
+    - get_best_posting_slots
+    - adapt_content_for_platforms
+
+playbooks:
+  - plan-weekly-campaign
+  - repurpose-content-to-8-networks
+  - recover-failed-posts
+  - triage-unified-inbox
